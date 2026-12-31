@@ -49,3 +49,18 @@ no centro em trapézio dourado, botões paralelogramo brancos):
   mesmo manifesto.
 - Segurança: trocar/rotacionar qualquer credencial que já tenha sido colada
   em chat.
+
+## Setup & Launcher para Windows (código aberto)
+
+O código-fonte do **AOL-Setup.exe** e do **AOL-Launcher.exe** (32 e 64 bits)
+fica em [`desktop/`](desktop/README.md), sob licença MIT, com build
+automatizado no GitHub Actions. Downloads:
+https://github.com/brandonbringhton-droid/Launcher-AOL/releases
+
+### Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io),
+certificate by [SignPath Foundation](https://signpath.org). Somente binários
+construídos pelo GitHub Actions a partir de releases marcadas são enviados
+para assinatura, com aprovação manual do dono do repositório. Política
+completa: [`desktop/CODE_SIGNING_POLICY.md`](desktop/CODE_SIGNING_POLICY.md).
