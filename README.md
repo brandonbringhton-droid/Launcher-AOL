@@ -8,7 +8,8 @@ Site separado do site oficial e da Wiki: projeto Vercel próprio + Supabase pró
    Não suba o `.rar` fechado.
 2. Abra o painel, entre com a senha, informe uma **versão nova** (ex.: `2026.12.31`)
    e as notas da atualização.
-3. Selecione a **pasta inteira** do jogo e clique em **Publicar versão**.
+3. Selecione a **pasta inteira** do jogo (ou vários arquivos soltos /
+   arrastar e soltar — multi-arquivos, pode misturar) e clique em **Publicar versão**.
    Arquivos grandes são divididos em partes automaticamente; cada arquivo ganha
    SHA-256 no manifesto.
 4. Pronto: o manifesto muda na hora e o launcher do jogador mostra **Atualizar**.
@@ -18,7 +19,10 @@ Site separado do site oficial e da Wiki: projeto Vercel próprio + Supabase pró
   - Compara `version` com a instalada; diferente ⇒ botão **Atualizar**.
   - Baixa só arquivos cujo `sha256` mudou; junta `parts` na ordem; confere o hash;
     depois libera **Jogar** (`exe`).
-- `GET /api/news` → últimas novidades para a tela inicial do launcher.
+- `GET /api/news` → últimas novidades **puxadas sozinhas do site oficial**
+  (mesma fonte das Novidades: `news_posts` publicadas) para a tela inicial
+  do launcher; publicou no site, aparece no launcher. Fallback local se o
+  site oficial falhar.
 
 ## Arquitetura / limites honestos
 - Vercel (projeto separado): painel + APIs. Segredos só em variáveis de ambiente
