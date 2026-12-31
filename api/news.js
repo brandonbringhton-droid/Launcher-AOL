@@ -25,7 +25,7 @@ module.exports = async (req, res) => {
   } catch (e) {
     try {
       const rows = await sb('/rest/v1/launcher_news?select=title,url,created_at&order=created_at.desc&limit=10');
-      json(res, 200, { news: rows, source: 'launcher-fallback' });
+      json(res, 200, { news: rows.filter(x => x.title !== '__server_status__'), source: 'launcher-fallback' });
     } catch (e2) {
       json(res, 500, { error: e2.message });
     }

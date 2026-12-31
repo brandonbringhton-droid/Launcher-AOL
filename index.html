@@ -218,6 +218,22 @@ footer a{text-decoration:none}
         <p class="hint">É esta a versão que o launcher do jogador enxerga agora.</p>
       </div>
 
+      <div class="card">
+        <h2>Status do servidor</h2>
+        <div class="statusBar">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span id="srvDot" title="Status do servidor" style="width:18px;height:18px;border-radius:50%;background:#888;display:inline-block;box-shadow:0 0 10px #0008"></span>
+            <div class="ver" id="srvStatus">carregando…</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+          <button class="btn gold" type="button" data-srv="online">🟢 Online</button>
+          <button class="btn" type="button" data-srv="maintenance">🟡 Manutenção</button>
+          <button class="btn" type="button" data-srv="offline">🔴 Offline</button>
+        </div>
+        <p class="hint" id="srvMsg">Clicar salva na hora: o launcher do jogador reflete em tempo real e o botão Jogar só libera com o servidor Online.</p>
+      </div>
+
       <div class="card teal">
         <h2>Últimas novidades</h2>
         <ul class="newsList" id="newsList"><li class="mut">carregando…</li></ul>
@@ -252,11 +268,34 @@ async function checkAuth(){
   $('gate').hidden = false;
   $('pwd').focus();
 }
+
+/* ---------- Status do servidor (salva em tempo real) ---------- */
+const SRV = {online:['Online','#2ecc71'],maintenance:['Manutenção','#f1c40f'],offline:['Offline','#e74c3c']};
+async function loadSrv(){
+  try{
+    const r=await fetch('/api/status',{cache:'no-store'}); const j=await r.json();
+    const [label,color]=SRV[j.status]||SRV.online;
+    $('srvStatus').textContent=label; $('srvDot').style.background=color;
+    $('srvDot').title='Servidor: '+label;
+  }catch(e){ $('srvStatus').textContent='—'; }
+}
+document.querySelectorAll('[data-srv]').forEach(b=>b.addEventListener('click',async()=>{
+  b.disabled=true; $('srvMsg').textContent='Salvando…';
+  try{
+    const r=await fetch('/api/status',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({status:b.dataset.srv})});
+    if(!r.ok) throw new Error((await r.json()).error||r.status);
+    await loadSrv();
+    $('srvMsg').textContent='Salvo! O launcher dos jogadores já reflete o novo status.';
+  }catch(e){ $('srvMsg').textContent='Não salvou: '+e.message; }
+  b.disabled=false;
+}));
+
 function enter(){
   $('gate').hidden = true;
   $('app').hidden = false;
   if ($('manifestUrl')) $('manifestUrl').textContent = location.origin + '/api/manifest';
-  refresh();
+  refresh(); loadSrv();
 }
 $('loginForm').addEventListener('submit', async e => {
   e.preventDefault();
