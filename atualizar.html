@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Launcher AOL — Adventure of Liberty</title>
+<meta name="description" content="Painel de publicação do launcher PC do Adventure of Liberty.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0906;--bg2:#14100a;--panel:#1b1409;--panel2:#241a0d;
+  --gold:#d4af37;--gold2:#f3d27a;--gold3:#8a6d1f;
+  --ink:#f5ecd7;--mut:#c9b98f;--line:#4a3a17;
+  --parch:#efe3c2;--parch-ink:#2b2110;--teal:#0f3d3a;--teal2:#17736b;
+  --ok:#7ee2a0;--err:#ff9a9a;--shadow:0 24px 60px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Inter,system-ui,sans-serif;background:
+  radial-gradient(1100px 520px at 50% -12%,rgba(212,175,55,.22),transparent 62%),
+  radial-gradient(800px 420px at 92% 18%,rgba(23,115,107,.20),transparent 60%),
+  linear-gradient(180deg,#171208,var(--bg) 42%)}
+a{color:var(--gold2)}
+button,input,textarea{font:inherit}
+[hidden]{display:none!important}
+
+/* ===== Menu superior — mesma identidade do site oficial ===== */
+header{position:sticky;top:0;z-index:30;background:linear-gradient(180deg,rgba(24,18,9,.98),rgba(11,9,6,.95));
+  backdrop-filter:blur(12px);border-bottom:2px solid var(--gold);box-shadow:0 12px 34px rgba(0,0,0,.6)}
+nav{max-width:1320px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:8px 20px;transition:padding .25s}
+.links{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.links.right{justify-content:flex-end}
+.links a{color:var(--ink);text-decoration:none;font-family:Cinzel,serif;font-weight:700;letter-spacing:.07em;
+  font-size:14px;text-transform:uppercase;position:relative;padding:8px 2px;transition:color .2s}
+.links a::after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .25s}
+.links a:hover,.links a.active{color:var(--gold2)}
+.links a:hover::after,.links a.active::after{width:100%}
+.links.right a{border:1px solid var(--gold);padding:8px 16px;background:rgba(212,175,55,.10);
+  clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%);transition:background .2s,color .2s}
+.links.right a:hover{background:linear-gradient(180deg,#fff,#e8e2d2);color:#171208}
+.links.right a::after{display:none}
+.logoWrap{background:linear-gradient(180deg,var(--gold2),#b8912a);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%);
+  padding:8px 38px 11px;display:flex;justify-content:center;align-items:center}
+.logo{height:56px;max-width:230px;object-fit:contain;transition:height .25s;filter:drop-shadow(0 3px 8px rgba(0,0,0,.45))}
+header.shrink nav{padding:2px 20px}
+header.shrink .logo{height:38px}
+
+/* ===== Botões no padrão oficial (paralelogramo branco / dourado) ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;
+  background:linear-gradient(180deg,#fff,#e8e2d2);color:#171208;padding:13px 26px;
+  font-family:Cinzel,serif;font-weight:900;letter-spacing:.05em;text-transform:uppercase;font-size:14px;
+  clip-path:polygon(11px 0,100% 0,calc(100% - 11px) 100%,0 100%);transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.btn.dark{background:linear-gradient(180deg,#3a2c12,#241a0d);color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold3)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.small{padding:7px 14px;font-size:12px}
+
+/* ===== Estrutura ===== */
+main{max-width:1180px;margin:auto;padding:34px 20px 80px}
+h1,h2,h3{font-family:Cinzel,serif;line-height:1.15}
+h1{font-size:clamp(30px,5vw,50px);margin:10px 0 12px}
+h2{font-size:clamp(22px,3.4vw,32px);color:var(--gold2);margin:0 0 14px}
+h3{color:var(--gold2);margin:22px 0 10px}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;
+  padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:rgba(212,175,55,.08)}
+.mut{color:var(--mut)} .ok{color:var(--ok)} .err{color:var(--err)}
+.lead{font-size:17px;line-height:1.65;color:var(--mut);max-width:760px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+  border-radius:18px;padding:26px;margin:20px 0;box-shadow:var(--shadow)}
+.card.parchment{background:linear-gradient(180deg,#f4e9cb,var(--parch));color:var(--parch-ink);border-color:#c9ad6a}
+.card.parchment h2{color:#5d4712}
+.card.parchment .mut{color:#6b5836}
+.card.teal{background:linear-gradient(180deg,#124743,var(--teal));border-color:#1f6a62}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.grid .card{margin:0}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+section{scroll-margin-top:110px}
+
+/* Tutorial */
+.steps{counter-reset:step;display:grid;gap:14px;margin:18px 0 4px;padding:0;list-style:none}
+.steps li{counter-increment:step;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;line-height:1.6}
+.steps li::before{content:counter(step);width:44px;height:44px;display:grid;place-items:center;border-radius:50%;
+  background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241a0d;font-family:Cinzel,serif;font-weight:900;font-size:19px;
+  box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.steps b{display:block;font-size:16px}
+code{background:rgba(212,175,55,.14);border:1px solid rgba(212,175,55,.35);border-radius:6px;padding:1px 7px;font-size:.92em}
+.parchment code{background:rgba(93,71,18,.10);border-color:rgba(93,71,18,.35)}
+
+/* Status / notícias */
+.statusBar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.statusBar .ver{font-family:Cinzel,serif;font-size:24px;font-weight:900;color:var(--gold2)}
+.newsList{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}
+.newsList a{display:flex;justify-content:space-between;gap:14px;align-items:baseline;text-decoration:none;color:var(--ink);
+  padding:11px 12px;border-radius:10px;border:1px solid transparent;transition:background .2s,border-color .2s}
+.newsList a:hover{background:rgba(212,175,55,.09);border-color:var(--line);color:var(--gold2)}
+.newsList .when{color:var(--mut);font-size:12px;white-space:nowrap}
+
+/* Formulário unificado */
+.field{margin:0 0 18px}
+label{display:block;font-weight:700;margin:0 0 7px}
+.hint{color:var(--mut);font-size:13px;line-height:1.55;margin:6px 0 0}
+input[type=text],input[type=password],textarea{width:100%;background:#0e0b06;color:var(--ink);
+  border:1px solid var(--line);border-radius:11px;padding:13px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+input[type=text]:focus,input[type=password]:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+input[type=file]{width:100%;background:#0e0b06;border:1px dashed var(--line);border-radius:11px;padding:14px;color:var(--mut)}
+.stepHead{display:flex;align-items:center;gap:12px;margin:30px 0 16px}
+.stepHead:first-of-type{margin-top:6px}
+.stepHead .n{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:50%;
+  background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241a0d;font-family:Cinzel,serif;font-weight:900}
+.stepHead h3{margin:0;font-size:20px}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:26px 18px;text-align:center;color:var(--mut);transition:border-color .2s,background .2s}
+.drop.over{border-color:var(--gold);background:rgba(212,175,55,.07);color:var(--gold2)}
+.fileRow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 12px;border:1px solid var(--line);
+  border-radius:10px;margin:8px 0;background:rgba(0,0,0,.25);word-break:break-all}
+.fileRow .meta{color:var(--mut);font-size:12px;white-space:nowrap}
+progress{width:100%;height:18px;accent-color:var(--gold);margin:14px 0 4px}
+details{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;background:rgba(0,0,0,.22)}
+summary{cursor:pointer;font-family:Cinzel,serif;font-weight:700;color:var(--gold2);letter-spacing:.04em}
+pre{background:#0e0b06;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;max-height:320px;font-size:12px;line-height:1.5}
+.publishBar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
+footer{text-align:center;color:var(--mut);padding:34px 20px 44px;border-top:1px solid var(--line)}
+footer a{text-decoration:none}
+.logout{background:none;border:0;color:var(--mut);cursor:pointer;text-decoration:underline;padding:0}
+.logout:hover{color:var(--gold2)}
+
+/* ===== Portão de senha ===== */
+.gate{min-height:100vh;display:grid;place-items:center;padding:24px 18px}
+.gateCard{width:min(460px,100%);text-align:center;background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--gold3);border-radius:20px;padding:38px 32px 32px;box-shadow:var(--shadow)}
+.gateCard .logo{height:74px;margin-bottom:8px}
+.gateCard h1{font-size:28px;margin:8px 0 8px}
+.gateCard p{color:var(--mut);line-height:1.6;margin:0 0 22px}
+.gateCard input{text-align:center;margin-bottom:14px}
+.gateCard .btn{width:100%}
+#loginMsg{min-height:22px;margin:14px 0 0}
+
+@media(max-width:860px){
+  nav{grid-template-columns:1fr;justify-items:center;gap:6px;padding:8px 14px}
+  .links{justify-content:center!important;gap:18px}
+  .links a{font-size:12px}
+  .logo{height:44px}
+  .logoWrap{order:-1;padding:6px 30px 8px}
+  main{padding:24px 14px 60px}
+  .card{padding:20px}
+  section{scroll-margin-top:170px}
+}
+</style>
+</head>
+<body>
+
+<!-- Só entra depois da senha; uma vez dentro, não pede de novo neste aparelho. -->
+<div class="gate" id="gate">
+  <form class="gateCard" id="loginForm" autocomplete="off">
+    <img class="logo" src="https://www.adventureofliberty.com/assets/logo-aol-2026.webp" alt="Adventure of Liberty">
+    <span class="pill">Launcher PC</span>
+    <h1>Painel do Launcher</h1>
+    <p>Área de publicação das atualizações do AOL.<br>Digite a senha para entrar.</p>
+    <input id="pwd" type="password" placeholder="Senha" autocomplete="current-password" aria-label="Senha">
+    <button class="btn gold" id="loginBtn" type="submit">Entrar</button>
+    <p id="loginMsg" role="status"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+<header id="topo">
+  <nav aria-label="Menu do launcher">
+    <div class="links">
+      <a href="/" data-nav="inicio" class="active">Início</a>
+      <a href="/atualizar.html" data-nav="atualizar">Atualizar</a>
+    </div>
+    <a class="logoWrap" href="/" aria-label="Adventure of Liberty — Launcher">
+      <img class="logo" src="https://www.adventureofliberty.com/assets/logo-aol-2026.webp" alt="Adventure of Liberty">
+    </a>
+    <div class="links right">
+      <a href="https://www.adventureofliberty.com" target="_blank" rel="noopener">Site</a>
+      <a href="https://wiki.adventureofliberty.com" target="_blank" rel="noopener">Wiki</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ ATUALIZAR (arquivos + manifesto unificados) ============ -->
+  <section id="atualizar">
+    <div class="card">
+      <span class="pill">Atualizar</span>
+      <h2 style="margin-top:12px">Subir arquivos e publicar</h2>
+      <p class="mut" style="line-height:1.65;margin:0">Um fluxo só: versão, notas e arquivos. Ao publicar, o manifesto que o launcher lê é gerado e trocado no mesmo instante — sem etapa separada.</p>
+
+      <div class="stepHead"><span class="n">1</span><h3>Versão e notas</h3></div>
+      <div class="field">
+        <label for="version">Versão nova</label>
+        <input id="version" type="text" placeholder="Ex.: 2026.12.31">
+        <p class="hint">Precisa ser diferente da versão que já está no ar.</p>
+      </div>
+      <div class="field">
+        <label for="notes">Notas da atualização</label>
+        <textarea id="notes" rows="3" placeholder="O que mudou nesta versão…"></textarea>
+      </div>
+
+      <div class="stepHead"><span class="n">2</span><h3>Arquivos do jogo</h3></div>
+      <div class="field">
+        <label for="folder">Pasta do jogo extraída (recomendado)</label>
+        <input id="folder" type="file" webkitdirectory directory multiple>
+        <p class="hint">Selecione a pasta inteira do build — a estrutura de pastas é preservada.</p>
+      </div>
+      <div class="field">
+        <label for="multi">…ou vários arquivos soltos</label>
+        <input id="multi" type="file" multiple>
+      </div>
+      <div class="drop" id="drop">Arraste e solte arquivos aqui também — pode misturar pasta + arquivos soltos.</div>
+      <p class="mut" id="selInfo" style="margin:16px 0 4px">Nenhum arquivo selecionado.</p>
+      <div id="fileList"></div>
+
+      <div class="stepHead"><span class="n">3</span><h3>Publicar</h3></div>
+      <progress id="prog" value="0" max="100" hidden></progress>
+      <p id="upMsg" role="status" style="min-height:22px;margin:8px 0"></p>
+      <div class="publishBar">
+        <p class="hint" style="margin:0;max-width:520px">Ao publicar, os arquivos sobem, o manifesto é gerado com o SHA-256 de cada um e a versão nova entra no ar na hora.</p>
+        <button class="btn gold" id="publishBtn" type="button">Publicar atualização</button>
+      </div>
+
+      <details>
+        <summary>Manifesto que o launcher lê</summary>
+        <p class="hint">O launcher consulta este endereço ao abrir. Versão diferente da instalada ⇒ botão <b>Atualizar</b>; ele baixa só os arquivos cujo SHA-256 mudou, junta as partes dos arquivos grandes, confere o hash e libera o <b>Jogar</b>.</p>
+        <div class="row" style="margin:12px 0">
+          <code id="manifestUrl"></code>
+          <button class="btn dark small" id="copyBtn" type="button">Copiar URL</button>
+          <button class="btn dark small" id="refreshBtn" type="button">Atualizar prévia</button>
+        </div>
+        <pre id="manifestPre">carregando…</pre>
+        <h3>Versões publicadas</h3>
+        <div id="releases" class="mut">—</div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Adventure of Liberty · Launcher PC ·
+  <a href="https://www.adventureofliberty.com" target="_blank" rel="noopener">Site</a> ·
+  <a href="https://wiki.adventureofliberty.com" target="_blank" rel="noopener">Wiki</a>
+  <br><br><button class="logout" id="logoutBtn" type="button">Sair deste aparelho</button>
+</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const PART = 40 * 1024 * 1024;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n > 1e9 ? (n/1e9).toFixed(2)+' GB' : n > 1e6 ? (n/1e6).toFixed(1)+' MB' : Math.max(1,Math.round(n/1e3))+' KB';
+
+/* ---------- Portão de senha (uma vez; depois não pede de novo) ---------- */
+async function checkAuth(){
+  try{
+    const r = await fetch('/api/login', {cache:'no-store'});
+    const j = await r.json();
+    if (j.authed) return enter();
+  }catch(e){ /* sem rede: fica no portão */ }
+  $('gate').hidden = false;
+  $('pwd').focus();
+}
+function enter(){
+  $('gate').hidden = true;
+  $('app').hidden = false;
+  if ($('manifestUrl')) $('manifestUrl').textContent = location.origin + '/api/manifest';
+  refresh();
+}
+$('loginForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  $('loginBtn').disabled = true;
+  $('loginMsg').textContent = 'Entrando…';
+  try{
+    const r = await fetch('/api/login', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({password: $('pwd').value})});
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error || 'Não foi possível entrar.');
+    $('pwd').value = '';
+    $('loginMsg').textContent = '';
+    enter();
+  }catch(err){
+    $('loginMsg').innerHTML = '<span class="err">' + esc(err.message) + '</span>';
+  }finally{ $('loginBtn').disabled = false; }
+});
+$('logoutBtn').addEventListener('click', async () => {
+  try{ await fetch('/api/login', {method:'DELETE'}); }catch(e){}
+  location.reload();
+});
+checkAuth();
+
+/* ---------- Menu: encolhe ao rolar; página atual pelo endereço ---------- */
+const paginaAtual = location.pathname.includes('atualizar') ? 'atualizar' : 'inicio';
+document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === paginaAtual));
+document.title = (paginaAtual === 'atualizar' ? 'Atualizar — ' : 'Início — ') + 'Launcher AOL';
+addEventListener('scroll', () => { $('topo').classList.toggle('shrink', scrollY > 40); }, {passive:true});
+
+/* ---------- Seleção de arquivos (pasta + soltos + arrastar) ---------- */
+let extraFiles = [];
+const allFiles = () => [...($('folder') ? $('folder').files : []), ...extraFiles];
+const relPath = f => (f.webkitRelativePath || f.name).split('/').slice(1).join('/') || f.name;
+
+function renderSel(){
+  const files = allFiles();
+  $('selInfo').textContent = files.length
+    ? files.length + ' arquivo(s) · ' + fmt(files.reduce((a,f) => a + f.size, 0))
+    : 'Nenhum arquivo selecionado.';
+  $('fileList').innerHTML = extraFiles.map((f,i) =>
+    '<div class="fileRow"><span>📄 ' + esc(f.name) + '</span>' +
+    '<span class="meta">' + fmt(f.size) + ' <button class="btn dark small" type="button" data-rm="' + i + '">remover</button></span></div>'
+  ).join('');
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { extraFiles.splice(+b.dataset.rm, 1); renderSel(); });
+}
+if ($('folder')) $('folder').addEventListener('change', renderSel);
+if ($('multi')) $('multi').addEventListener('change', e => { extraFiles.push(...e.target.files); e.target.value = ''; renderSel(); });
+const drop = $('drop');
+if (drop) {
+['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', e => { extraFiles.push(...e.dataTransfer.files); renderSel(); });
+}
+
+/* ---------- Estado atual: versão, manifesto, novidades (só títulos) ---------- */
+async function refresh(){
+  try{
+    const m = await (await fetch('/api/manifest', {cache:'no-store'})).json();
+    if ($('curVer')) { $('curVer').textContent = m.version || 'nenhuma ainda'; $('curInfo').textContent = m.version ? m.files.length + ' arquivos · ' + fmt(m.total_size) : 'Publique a primeira atualização em Atualizar.'; }
+    if ($('manifestPre')) $('manifestPre').textContent = JSON.stringify(m, null, 2).slice(0, 6000);
+  }catch(e){ if ($('manifestPre')) $('manifestPre').textContent = 'Erro ao ler o manifesto: ' + e.message; }
+
+  try{
+    if (!$('releases')) throw 0;
+    const r = await (await fetch('/api/release', {cache:'no-store'})).json();
+    $('releases').innerHTML = r.releases && r.releases.length
+      ? r.releases.map(x => '<p>' + (x.is_current ? '⭐' : '•') + ' <b>' + esc(x.version) + '</b> — ' + fmt(x.total_size) +
+          ' — ' + new Date(x.created_at).toLocaleString('pt-BR') +
+          (x.notes ? '<br><span class="mut">' + esc(x.notes) + '</span>' : '') + '</p>').join('')
+      : 'Nenhuma versão publicada ainda.';
+  }catch(e){ if ($('releases')) $('releases').textContent = '—'; }
+
+  try{
+    if (!$('newsList')) throw 0;
+    const n = await (await fetch('/api/news', {cache:'no-store'})).json();
+    $('newsList').innerHTML = n.news && n.news.length
+      ? n.news.map(x => '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener"><span>' + esc(x.title) + '</span>' +
+          (x.created_at ? '<span class="when">' + new Date(x.created_at).toLocaleDateString('pt-BR') + '</span>' : '') + '</a></li>').join('')
+      : '<li class="mut">Nenhuma novidade no site oficial ainda.</li>';
+  }catch(e){ if ($('newsList')) $('newsList').innerHTML = '<li class="mut">Não foi possível carregar as novidades agora.</li>'; }
+}
+if ($('refreshBtn')) $('refreshBtn').addEventListener('click', refresh);
+if ($('copyBtn')) $('copyBtn').addEventListener('click', () => navigator.clipboard.writeText($('manifestUrl').textContent));
+
+/* ---------- Publicar: arquivos + manifesto num clique só ---------- */
+async function sha256(buf){
+  const h = await crypto.subtle.digest('SHA-256', buf);
+  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+async function uploadPart(path, blob){
+  const r = await fetch('/api/upload-url', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({path})});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || 'Sessão expirada — recarregue a página e entre de novo.');
+  const u = await fetch(j.signedUrl, {method:'PUT', headers:{'Content-Type':'application/octet-stream','x-upsert':'true'}, body: blob});
+  if (!u.ok) throw new Error('Upload falhou (' + u.status + ') em ' + path);
+  return j.publicUrl;
+}
+
+if ($('publishBtn')) $('publishBtn').addEventListener('click', async () => {
+  const version = $('version').value.trim();
+  const files = allFiles();
+  const msg = $('upMsg');
+  if (!version || !files.length){
+    msg.innerHTML = '<span class="err">Informe a versão nova e selecione a pasta ou os arquivos do jogo.</span>';
+    return;
+  }
+  const paths = files.map(relPath);
+  const dup = paths.find((p,i) => paths.indexOf(p) !== i);
+  if (dup){
+    msg.innerHTML = '<span class="err">Arquivo repetido na seleção: ' + esc(dup) + '. Remova a cópia e tente de novo.</span>';
+    return;
+  }
+
+  $('publishBtn').disabled = true;
+  $('prog').hidden = false;
+  $('prog').value = 0;
+  const total = files.reduce((a,f) => a + f.size, 0);
+  let done = 0;
+  const out = [];
+  try{
+    for (const f of files){
+      const rel = relPath(f);
+      const hash = await sha256(await f.arrayBuffer());
+      const parts = [];
+      if (f.size <= PART){
+        parts.push({url: await uploadPart('releases/' + version + '/' + rel, f), size: f.size});
+        done += f.size;
+      }else{
+        for (let i = 0, off = 0; off < f.size; i++, off += PART){
+          const chunk = f.slice(off, off + PART);
+          msg.textContent = 'Enviando ' + rel + ' (parte ' + (i+1) + ')…';
+          parts.push({url: await uploadPart('releases/' + version + '/' + rel + '.part' + String(i).padStart(3,'0'), chunk), size: chunk.size});
+          done += chunk.size;
+          $('prog').value = done / total * 100;
+        }
+      }
+      $('prog').value = done / total * 100;
+      msg.textContent = 'Enviando ' + rel + '…';
+      out.push({path: rel, size: f.size, sha256: hash, parts});
+    }
+
+    msg.textContent = 'Gerando o manifesto e colocando a versão no ar…';
+    const exe = (out.find(f => /\.exe$/i.test(f.path)) || {}).path || 'Adventure Of Liberty.exe';
+    const r = await fetch('/api/release', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({version, notes: $('notes').value.trim(), files: out, exe})});
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error || 'Falha ao publicar a versão.');
+
+    msg.innerHTML = '<span class="ok">✅ Atualização ' + esc(version) + ' publicada! Quem abrir o launcher já vê o botão Atualizar.</span>';
+    refresh();
+  }catch(e){
+    msg.innerHTML = '<span class="err">Erro: ' + esc(e.message) + '</span>';
+  }finally{
+    $('publishBtn').disabled = false;
+  }
+});
+</script>
+</body>
+</html>

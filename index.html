@@ -170,10 +170,10 @@ footer a{text-decoration:none}
 <header id="topo">
   <nav aria-label="Menu do launcher">
     <div class="links">
-      <a href="#inicio" data-nav="inicio" class="active">Início</a>
-      <a href="#atualizar" data-nav="atualizar">Atualizar</a>
+      <a href="/" data-nav="inicio" class="active">Início</a>
+      <a href="/atualizar.html" data-nav="atualizar">Atualizar</a>
     </div>
-    <a class="logoWrap" href="#inicio" aria-label="Adventure of Liberty — Launcher">
+    <a class="logoWrap" href="/" aria-label="Adventure of Liberty — Launcher">
       <img class="logo" src="https://www.adventureofliberty.com/assets/logo-aol-2026.webp" alt="Adventure of Liberty">
     </a>
     <div class="links right">
@@ -200,7 +200,7 @@ footer a{text-decoration:none}
         <li><div><b>As notas da atualização</b>
           Um texto curto contando o que mudou, para o jogador ler no launcher.</div></li>
         <li><div><b>Publicar uma vez só</b>
-          Arquivos e manifesto vão juntos no mesmo clique, em <a href="#atualizar"><b>Atualizar</b></a>. Não existe um segundo trabalho depois: terminou de enviar, a atualização já está no ar.</div></li>
+          Arquivos e manifesto vão juntos no mesmo clique, em <a href="/atualizar.html"><b>Atualizar</b></a>. Não existe um segundo trabalho depois: terminou de enviar, a atualização já está no ar.</div></li>
       </ol>
       <p class="mut" style="margin:16px 0 0">Arquivos grandes são divididos em partes automaticamente e cada arquivo é conferido por SHA-256. O jogador baixa só o que mudou em relação à versão que ele já tem.</p>
     </div>
@@ -213,7 +213,7 @@ footer a{text-decoration:none}
             <div class="ver" id="curVer">carregando…</div>
             <div class="mut" id="curInfo"></div>
           </div>
-          <a class="btn gold" href="#atualizar">Atualizar</a>
+          <a class="btn gold" href="/atualizar.html">Atualizar</a>
         </div>
         <p class="hint">É esta a versão que o launcher do jogador enxerga agora.</p>
       </div>
@@ -226,60 +226,6 @@ footer a{text-decoration:none}
     </div>
   </section>
 
-  <!-- ============ ATUALIZAR (arquivos + manifesto unificados) ============ -->
-  <section id="atualizar">
-    <div class="card">
-      <span class="pill">Atualizar</span>
-      <h2 style="margin-top:12px">Subir arquivos e publicar</h2>
-      <p class="mut" style="line-height:1.65;margin:0">Um fluxo só: versão, notas e arquivos. Ao publicar, o manifesto que o launcher lê é gerado e trocado no mesmo instante — sem etapa separada.</p>
-
-      <div class="stepHead"><span class="n">1</span><h3>Versão e notas</h3></div>
-      <div class="field">
-        <label for="version">Versão nova</label>
-        <input id="version" type="text" placeholder="Ex.: 2026.12.31">
-        <p class="hint">Precisa ser diferente da versão que já está no ar.</p>
-      </div>
-      <div class="field">
-        <label for="notes">Notas da atualização</label>
-        <textarea id="notes" rows="3" placeholder="O que mudou nesta versão…"></textarea>
-      </div>
-
-      <div class="stepHead"><span class="n">2</span><h3>Arquivos do jogo</h3></div>
-      <div class="field">
-        <label for="folder">Pasta do jogo extraída (recomendado)</label>
-        <input id="folder" type="file" webkitdirectory directory multiple>
-        <p class="hint">Selecione a pasta inteira do build — a estrutura de pastas é preservada.</p>
-      </div>
-      <div class="field">
-        <label for="multi">…ou vários arquivos soltos</label>
-        <input id="multi" type="file" multiple>
-      </div>
-      <div class="drop" id="drop">Arraste e solte arquivos aqui também — pode misturar pasta + arquivos soltos.</div>
-      <p class="mut" id="selInfo" style="margin:16px 0 4px">Nenhum arquivo selecionado.</p>
-      <div id="fileList"></div>
-
-      <div class="stepHead"><span class="n">3</span><h3>Publicar</h3></div>
-      <progress id="prog" value="0" max="100" hidden></progress>
-      <p id="upMsg" role="status" style="min-height:22px;margin:8px 0"></p>
-      <div class="publishBar">
-        <p class="hint" style="margin:0;max-width:520px">Ao publicar, os arquivos sobem, o manifesto é gerado com o SHA-256 de cada um e a versão nova entra no ar na hora.</p>
-        <button class="btn gold" id="publishBtn" type="button">Publicar atualização</button>
-      </div>
-
-      <details>
-        <summary>Manifesto que o launcher lê</summary>
-        <p class="hint">O launcher consulta este endereço ao abrir. Versão diferente da instalada ⇒ botão <b>Atualizar</b>; ele baixa só os arquivos cujo SHA-256 mudou, junta as partes dos arquivos grandes, confere o hash e libera o <b>Jogar</b>.</p>
-        <div class="row" style="margin:12px 0">
-          <code id="manifestUrl"></code>
-          <button class="btn dark small" id="copyBtn" type="button">Copiar URL</button>
-          <button class="btn dark small" id="refreshBtn" type="button">Atualizar prévia</button>
-        </div>
-        <pre id="manifestPre">carregando…</pre>
-        <h3>Versões publicadas</h3>
-        <div id="releases" class="mut">—</div>
-      </details>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -309,7 +255,7 @@ async function checkAuth(){
 function enter(){
   $('gate').hidden = true;
   $('app').hidden = false;
-  $('manifestUrl').textContent = location.origin + '/api/manifest';
+  if ($('manifestUrl')) $('manifestUrl').textContent = location.origin + '/api/manifest';
   refresh();
 }
 $('loginForm').addEventListener('submit', async e => {
@@ -334,17 +280,15 @@ $('logoutBtn').addEventListener('click', async () => {
 });
 checkAuth();
 
-/* ---------- Menu: encolhe ao rolar + marca a seção atual ---------- */
-addEventListener('scroll', () => {
-  $('topo').classList.toggle('shrink', scrollY > 40);
-  const y = scrollY + innerHeight * 0.35;
-  const current = $('atualizar').offsetTop <= y ? 'atualizar' : 'inicio';
-  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === current));
-}, {passive:true});
+/* ---------- Menu: encolhe ao rolar; página atual pelo endereço ---------- */
+const paginaAtual = location.pathname.includes('atualizar') ? 'atualizar' : 'inicio';
+document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === paginaAtual));
+document.title = (paginaAtual === 'atualizar' ? 'Atualizar — ' : 'Início — ') + 'Launcher AOL';
+addEventListener('scroll', () => { $('topo').classList.toggle('shrink', scrollY > 40); }, {passive:true});
 
 /* ---------- Seleção de arquivos (pasta + soltos + arrastar) ---------- */
 let extraFiles = [];
-const allFiles = () => [...$('folder').files, ...extraFiles];
+const allFiles = () => [...($('folder') ? $('folder').files : []), ...extraFiles];
 const relPath = f => (f.webkitRelativePath || f.name).split('/').slice(1).join('/') || f.name;
 
 function renderSel(){
@@ -358,41 +302,44 @@ function renderSel(){
   ).join('');
   document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { extraFiles.splice(+b.dataset.rm, 1); renderSel(); });
 }
-$('folder').addEventListener('change', renderSel);
-$('multi').addEventListener('change', e => { extraFiles.push(...e.target.files); e.target.value = ''; renderSel(); });
+if ($('folder')) $('folder').addEventListener('change', renderSel);
+if ($('multi')) $('multi').addEventListener('change', e => { extraFiles.push(...e.target.files); e.target.value = ''; renderSel(); });
 const drop = $('drop');
+if (drop) {
 ['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
 ['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
 drop.addEventListener('drop', e => { extraFiles.push(...e.dataTransfer.files); renderSel(); });
+}
 
 /* ---------- Estado atual: versão, manifesto, novidades (só títulos) ---------- */
 async function refresh(){
   try{
     const m = await (await fetch('/api/manifest', {cache:'no-store'})).json();
-    $('curVer').textContent = m.version || 'nenhuma ainda';
-    $('curInfo').textContent = m.version ? m.files.length + ' arquivos · ' + fmt(m.total_size) : 'Publique a primeira atualização em Atualizar.';
-    $('manifestPre').textContent = JSON.stringify(m, null, 2).slice(0, 6000);
-  }catch(e){ $('manifestPre').textContent = 'Erro ao ler o manifesto: ' + e.message; }
+    if ($('curVer')) { $('curVer').textContent = m.version || 'nenhuma ainda'; $('curInfo').textContent = m.version ? m.files.length + ' arquivos · ' + fmt(m.total_size) : 'Publique a primeira atualização em Atualizar.'; }
+    if ($('manifestPre')) $('manifestPre').textContent = JSON.stringify(m, null, 2).slice(0, 6000);
+  }catch(e){ if ($('manifestPre')) $('manifestPre').textContent = 'Erro ao ler o manifesto: ' + e.message; }
 
   try{
+    if (!$('releases')) throw 0;
     const r = await (await fetch('/api/release', {cache:'no-store'})).json();
     $('releases').innerHTML = r.releases && r.releases.length
       ? r.releases.map(x => '<p>' + (x.is_current ? '⭐' : '•') + ' <b>' + esc(x.version) + '</b> — ' + fmt(x.total_size) +
           ' — ' + new Date(x.created_at).toLocaleString('pt-BR') +
           (x.notes ? '<br><span class="mut">' + esc(x.notes) + '</span>' : '') + '</p>').join('')
       : 'Nenhuma versão publicada ainda.';
-  }catch(e){ $('releases').textContent = '—'; }
+  }catch(e){ if ($('releases')) $('releases').textContent = '—'; }
 
   try{
+    if (!$('newsList')) throw 0;
     const n = await (await fetch('/api/news', {cache:'no-store'})).json();
     $('newsList').innerHTML = n.news && n.news.length
       ? n.news.map(x => '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener"><span>' + esc(x.title) + '</span>' +
           (x.created_at ? '<span class="when">' + new Date(x.created_at).toLocaleDateString('pt-BR') + '</span>' : '') + '</a></li>').join('')
       : '<li class="mut">Nenhuma novidade no site oficial ainda.</li>';
-  }catch(e){ $('newsList').innerHTML = '<li class="mut">Não foi possível carregar as novidades agora.</li>'; }
+  }catch(e){ if ($('newsList')) $('newsList').innerHTML = '<li class="mut">Não foi possível carregar as novidades agora.</li>'; }
 }
-$('refreshBtn').addEventListener('click', refresh);
-$('copyBtn').addEventListener('click', () => navigator.clipboard.writeText($('manifestUrl').textContent));
+if ($('refreshBtn')) $('refreshBtn').addEventListener('click', refresh);
+if ($('copyBtn')) $('copyBtn').addEventListener('click', () => navigator.clipboard.writeText($('manifestUrl').textContent));
 
 /* ---------- Publicar: arquivos + manifesto num clique só ---------- */
 async function sha256(buf){
@@ -408,7 +355,7 @@ async function uploadPart(path, blob){
   return j.publicUrl;
 }
 
-$('publishBtn').addEventListener('click', async () => {
+if ($('publishBtn')) $('publishBtn').addEventListener('click', async () => {
   const version = $('version').value.trim();
   const files = allFiles();
   const msg = $('upMsg');
