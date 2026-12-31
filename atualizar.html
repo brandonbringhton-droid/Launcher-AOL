@@ -121,6 +121,12 @@ progress{width:100%;height:18px;accent-color:var(--gold);margin:14px 0 4px}
 details{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;background:rgba(0,0,0,.22)}
 summary{cursor:pointer;font-family:Cinzel,serif;font-weight:700;color:var(--gold2);letter-spacing:.04em}
 pre{background:#0e0b06;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;max-height:320px;font-size:12px;line-height:1.5}
+.diffGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.diffBox{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;background:rgba(0,0,0,.25)}
+.diffBox b{display:block;font-size:26px;font-family:Cinzel,serif;color:var(--gold2)}
+.diffBox span{color:var(--mut);font-size:13px}
+.drop.big{padding:44px 20px;border-width:3px;cursor:pointer}
+.drop.big b{display:block;font-family:Cinzel,serif;font-size:22px;color:var(--gold2);margin-bottom:8px}
 .publishBar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;
   border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
 footer{text-align:center;color:var(--mut);padding:34px 20px 44px;border-top:1px solid var(--line)}
@@ -190,38 +196,40 @@ footer a{text-decoration:none}
     <div class="card">
       <span class="pill">Atualizar</span>
       <h2 style="margin-top:12px">Subir arquivos e publicar</h2>
-      <p class="mut" style="line-height:1.65;margin:0">Um fluxo só: versão, notas e arquivos. Ao publicar, o manifesto que o launcher lê é gerado e trocado no mesmo instante — sem etapa separada.</p>
+      <p class="mut" style="line-height:1.65;margin:0">Um fluxo só: jogue a pasta inteira do build, confira o que mudou e publique. Só os arquivos alterados sobem; o manifesto que o launcher lê é trocado no mesmo instante — sem etapa separada.</p>
 
       <div class="stepHead"><span class="n">1</span><h3>Versão e notas</h3></div>
       <div class="field">
         <label for="version">Versão nova</label>
         <input id="version" type="text" placeholder="Ex.: 2026.12.31">
-        <p class="hint">Precisa ser diferente da versão que já está no ar.</p>
+        <p class="hint">Já vem preenchida com a data de hoje. Precisa ser diferente da versão que já está no ar — é a troca desse número que faz o botão Atualizar aparecer no launcher.</p>
       </div>
       <div class="field">
         <label for="notes">Notas da atualização</label>
         <textarea id="notes" rows="3" placeholder="O que mudou nesta versão…"></textarea>
       </div>
 
-      <div class="stepHead"><span class="n">2</span><h3>Arquivos do jogo</h3></div>
-      <div class="field">
-        <label for="folder">Pasta do jogo extraída (recomendado)</label>
-        <input id="folder" type="file" webkitdirectory directory multiple>
-        <p class="hint">Selecione a pasta inteira do build — a estrutura de pastas é preservada.</p>
+      <div class="stepHead"><span class="n">2</span><h3>Jogue a pasta inteira do jogo aqui</h3></div>
+      <p class="mut" style="line-height:1.65;margin:0 0 16px">Não precisa separar nada: arraste a <b>pasta inteira do build</b> — com todas as pastas dentro de pastas. O painel compara com a versão que está no ar e <b>sobe só os arquivos novos ou alterados</b>. Os iguais são reaproveitados sem reenviar, e os que sumiram da pasta saem da atualização.</p>
+      <div class="drop big" id="drop" role="button" tabindex="0" aria-label="Selecionar a pasta inteira do jogo">
+        <b>📁 Arraste a pasta inteira do jogo pra cá</b>
+        …ou clique aqui para escolher a pasta (todas as subpastas entram juntas).
       </div>
-      <div class="field">
-        <label for="multi">…ou vários arquivos soltos</label>
+      <input id="folder" type="file" webkitdirectory directory multiple hidden>
+      <div class="field" style="margin-top:16px">
+        <label for="multi">Só alguns arquivos soltos? (opcional)</label>
         <input id="multi" type="file" multiple>
+        <p class="hint">Cuidado: publicar só arquivos soltos faz o resto do jogo sair da atualização. Para build novo, use sempre a pasta inteira acima.</p>
       </div>
-      <div class="drop" id="drop">Arraste e solte arquivos aqui também — pode misturar pasta + arquivos soltos.</div>
-      <p class="mut" id="selInfo" style="margin:16px 0 4px">Nenhum arquivo selecionado.</p>
+      <p class="mut" id="selInfo" style="margin:16px 0 4px">Nenhuma pasta selecionada ainda.</p>
+      <div id="diffBox"></div>
       <div id="fileList"></div>
 
       <div class="stepHead"><span class="n">3</span><h3>Publicar</h3></div>
       <progress id="prog" value="0" max="100" hidden></progress>
       <p id="upMsg" role="status" style="min-height:22px;margin:8px 0"></p>
       <div class="publishBar">
-        <p class="hint" style="margin:0;max-width:520px">Ao publicar, os arquivos sobem, o manifesto é gerado com o SHA-256 de cada um e a versão nova entra no ar na hora.</p>
+        <p class="hint" style="margin:0;max-width:520px">Ao publicar, só os arquivos novos/alterados sobem, o manifesto é gerado com o SHA-256 de cada um e a versão nova entra no ar na hora (o launcher percebe em até ~30s).</p>
         <button class="btn gold" id="publishBtn" type="button">Publicar atualização</button>
       </div>
 
@@ -299,37 +307,165 @@ document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active'
 document.title = (paginaAtual === 'atualizar' ? 'Atualizar — ' : 'Início — ') + 'Launcher AOL';
 addEventListener('scroll', () => { $('topo').classList.toggle('shrink', scrollY > 40); }, {passive:true});
 
-/* ---------- Seleção de arquivos (pasta + soltos + arrastar) ---------- */
-let extraFiles = [];
-const allFiles = () => [...($('folder') ? $('folder').files : []), ...extraFiles];
-const relPath = f => (f.webkitRelativePath || f.name).split('/').slice(1).join('/') || f.name;
+/* ---------- Seleção: pasta inteira (com subpastas) + comparação automática ---------- */
+// sel = [{file, rel, hash, status}] — rel é o caminho dentro do jogo (sem a pasta-raiz).
+let sel = [];
+let curManifest = null;   // manifesto que está no ar agora
+let analysis = null;      // {novos, alterados, iguais, removidos, uploadBytes}
+let analyzing = false;
 
+async function loadManifest(){
+  const m = await (await fetch('/api/manifest', {cache:'no-store'})).json();
+  curManifest = m && Array.isArray(m.files) ? m : {version:null, files:[], total_size:0};
+  return curManifest;
+}
+function suggestVersion(){
+  const d = new Date(), pad = n => String(n).padStart(2,'0');
+  let v = d.getFullYear() + '.' + pad(d.getMonth()+1) + '.' + pad(d.getDate());
+  const cur = curManifest && curManifest.version;
+  if (cur === v) v += '.2';
+  else if (cur && cur.startsWith(v + '.')){
+    const n = parseInt(cur.slice(v.length+1), 10);
+    if (!isNaN(n)) v += '.' + (n+1);
+  }
+  return v;
+}
+function addFiles(items){
+  const byRel = new Map(sel.map(x => [x.rel, x]));
+  for (const it of items) if (it.rel && !it.rel.endsWith('/')) byRel.set(it.rel, {file: it.file, rel: it.rel});
+  sel = [...byRel.values()].sort((a,b) => a.rel.localeCompare(b.rel));
+  renderSel();
+  analyze();
+}
 function renderSel(){
-  const files = allFiles();
-  $('selInfo').textContent = files.length
-    ? files.length + ' arquivo(s) · ' + fmt(files.reduce((a,f) => a + f.size, 0))
-    : 'Nenhum arquivo selecionado.';
-  $('fileList').innerHTML = extraFiles.map((f,i) =>
-    '<div class="fileRow"><span>📄 ' + esc(f.name) + '</span>' +
-    '<span class="meta">' + fmt(f.size) + ' <button class="btn dark small" type="button" data-rm="' + i + '">remover</button></span></div>'
-  ).join('');
-  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { extraFiles.splice(+b.dataset.rm, 1); renderSel(); });
+  if (!$('selInfo')) return;
+  const total = sel.reduce((a,x) => a + x.file.size, 0);
+  $('selInfo').textContent = sel.length
+    ? sel.length + ' arquivo(s) na pasta · ' + fmt(total) + ' no total'
+    : 'Nenhuma pasta selecionada ainda.';
+  $('fileList').innerHTML = sel.length
+    ? '<p><button class="btn dark small" type="button" id="clearSel">Limpar seleção</button></p>' : '';
+  const c = $('clearSel');
+  if (c) c.onclick = () => { sel = []; analysis = null; $('diffBox').innerHTML = ''; renderSel(); updatePublishBtn(); };
 }
-if ($('folder')) $('folder').addEventListener('change', renderSel);
-if ($('multi')) $('multi').addEventListener('change', e => { extraFiles.push(...e.target.files); e.target.value = ''; renderSel(); });
+function updatePublishBtn(){
+  const b = $('publishBtn'); if (!b) return;
+  if (analyzing){ b.disabled = true; b.textContent = 'Comparando com a versão no ar…'; return; }
+  b.disabled = false;
+  if (analysis && sel.length){
+    const n = analysis.novos.length + analysis.alterados.length;
+    b.textContent = n
+      ? 'Publicar atualização (sobe só ' + n + ' arquivo(s) · ' + fmt(analysis.uploadBytes) + ')'
+      : 'Publicar atualização';
+  } else b.textContent = 'Publicar atualização';
+}
+const listHtml = (titulo, arr, cor) => arr.length
+  ? '<details><summary style="color:' + cor + '">' + titulo + ' (' + arr.length + ')</summary><pre>' +
+    esc(arr.slice(0,300).map(x => x.rel || x.path).join('\n')) +
+    (arr.length > 300 ? '\n… e mais ' + (arr.length-300) : '') + '</pre></details>' : '';
+
+async function analyze(){
+  if (!$('diffBox') || !sel.length){ analysis = null; updatePublishBtn(); return; }
+  analyzing = true; updatePublishBtn();
+  $('diffBox').innerHTML = '<p class="mut">Comparando a pasta com a versão que está no ar…</p>';
+  try{
+    if (!curManifest) await loadManifest();
+    const cur = new Map((curManifest.files || []).map(f => [f.path, f]));
+    const total = sel.reduce((a,x) => a + x.file.size, 0);
+    let done = 0;
+    for (const x of sel){
+      // Atalho: mesmo caminho + mesmo tamanho ainda exige hash (arquivo pode ter mudado sem mudar de tamanho).
+      x.hash = await sha256(await x.file.arrayBuffer());
+      const old = cur.get(x.rel);
+      x.status = !old ? 'novo' : (old.sha256 === x.hash ? 'igual' : 'alterado');
+      x.old = old || null;
+      done += x.file.size;
+      $('diffBox').innerHTML = '<p class="mut">Comparando… ' + Math.round(done/Math.max(1,total)*100) +
+        '% (' + fmt(done) + ' de ' + fmt(total) + ' conferidos aqui no seu PC — nada subiu ainda)</p>';
+    }
+    const inSel = new Set(sel.map(x => x.rel));
+    analysis = {
+      novos: sel.filter(x => x.status === 'novo'),
+      alterados: sel.filter(x => x.status === 'alterado'),
+      iguais: sel.filter(x => x.status === 'igual'),
+      removidos: (curManifest.files || []).filter(f => !inSel.has(f.path)),
+    };
+    analysis.uploadBytes = [...analysis.novos, ...analysis.alterados].reduce((a,x) => a + x.file.size, 0);
+    const semExe = !sel.some(x => /\.exe$/i.test(x.rel));
+    $('diffBox').innerHTML =
+      '<div class="diffGrid">' +
+      '<div class="diffBox"><b>' + analysis.novos.length + '</b><span>🆕 novos (sobem)</span></div>' +
+      '<div class="diffBox"><b>' + analysis.alterados.length + '</b><span>✏️ alterados (sobem)</span></div>' +
+      '<div class="diffBox"><b>' + analysis.iguais.length + '</b><span>✅ iguais (não reenviam)</span></div>' +
+      '<div class="diffBox"><b>' + analysis.removidos.length + '</b><span>🗑️ removidos (saem)</span></div>' +
+      '</div>' +
+      '<p class="mut">Vai subir só <b>' + fmt(analysis.uploadBytes) + '</b> de ' + fmt(total) +
+      ' — o resto já está no servidor e é reaproveitado.</p>' +
+      (semExe ? '<p class="err">⚠️ Nenhum arquivo .exe nesta seleção. Se for o build do jogo, provavelmente a pasta errada foi escolhida.</p>' : '') +
+      listHtml('🆕 Novos', analysis.novos, 'var(--ok)') +
+      listHtml('✏️ Alterados', analysis.alterados, 'var(--gold2)') +
+      listHtml('🗑️ Removidos da atualização', analysis.removidos, 'var(--err)');
+  }catch(e){
+    analysis = null;
+    $('diffBox').innerHTML = '<p class="err">Não consegui comparar agora: ' + esc(e.message) + '</p>';
+  }finally{ analyzing = false; updatePublishBtn(); }
+}
+
+/* Arrastar a pasta: percorre subpastas (webkitGetAsEntry) preservando os caminhos. */
+function entryFiles(entry, prefix){
+  return new Promise(resolve => {
+    if (entry.isFile) entry.file(f => resolve([{file:f, rel: prefix + entry.name}]), () => resolve([]));
+    else if (entry.isDirectory){
+      const reader = entry.createReader(), out = [];
+      const readBatch = () => reader.readEntries(async entries => {
+        if (!entries.length) return resolve(out);
+        for (const e of entries) out.push(...await entryFiles(e, prefix + entry.name + '/'));
+        readBatch();
+      }, () => resolve(out));
+      readBatch();
+    } else resolve([]);
+  });
+}
 const drop = $('drop');
-if (drop) {
-['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
-['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
-drop.addEventListener('drop', e => { extraFiles.push(...e.dataTransfer.files); renderSel(); });
+if (drop){
+  drop.addEventListener('click', () => $('folder').click());
+  drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); $('folder').click(); } });
+  ['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
+  ['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
+  drop.addEventListener('drop', async e => {
+    const items = [...(e.dataTransfer.items || [])];
+    const entries = items.map(i => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
+    if (entries.length){
+      let all = [];
+      for (const en of entries) all.push(...await entryFiles(en, ''));
+      // Se arrastou UMA pasta, tira o nome dela da frente (é a raiz do jogo).
+      if (entries.length === 1 && entries[0].isDirectory)
+        all = all.map(x => ({file:x.file, rel: x.rel.split('/').slice(1).join('/')}));
+      addFiles(all.filter(x => x.rel));
+    } else {
+      addFiles([...e.dataTransfer.files].map(f => ({file:f, rel:f.name})));
+    }
+  });
 }
+if ($('folder')) $('folder').addEventListener('change', e => {
+  addFiles([...e.target.files].map(f => ({
+    file: f,
+    rel: (f.webkitRelativePath || f.name).split('/').slice(1).join('/') || f.name,
+  })));
+  e.target.value = '';
+});
+if ($('multi')) $('multi').addEventListener('change', e => {
+  addFiles([...e.target.files].map(f => ({file:f, rel:f.name})));
+  e.target.value = '';
+});
 
 /* ---------- Estado atual: versão, manifesto, novidades (só títulos) ---------- */
 async function refresh(){
   try{
-    const m = await (await fetch('/api/manifest', {cache:'no-store'})).json();
+    const m = await loadManifest();
     if ($('curVer')) { $('curVer').textContent = m.version || 'nenhuma ainda'; $('curInfo').textContent = m.version ? m.files.length + ' arquivos · ' + fmt(m.total_size) : 'Publique a primeira atualização em Atualizar.'; }
     if ($('manifestPre')) $('manifestPre').textContent = JSON.stringify(m, null, 2).slice(0, 6000);
+    if ($('version') && !$('version').value) $('version').value = suggestVersion();
   }catch(e){ if ($('manifestPre')) $('manifestPre').textContent = 'Erro ao ler o manifesto: ' + e.message; }
 
   try{
@@ -354,7 +490,7 @@ async function refresh(){
 if ($('refreshBtn')) $('refreshBtn').addEventListener('click', refresh);
 if ($('copyBtn')) $('copyBtn').addEventListener('click', () => navigator.clipboard.writeText($('manifestUrl').textContent));
 
-/* ---------- Publicar: arquivos + manifesto num clique só ---------- */
+/* ---------- Publicar: sobe SÓ novo/alterado; igual reaproveita o que já está no servidor ---------- */
 async function sha256(buf){
   const h = await crypto.subtle.digest('SHA-256', buf);
   return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2,'0')).join('');
@@ -370,45 +506,55 @@ async function uploadPart(path, blob){
 
 if ($('publishBtn')) $('publishBtn').addEventListener('click', async () => {
   const version = $('version').value.trim();
-  const files = allFiles();
   const msg = $('upMsg');
-  if (!version || !files.length){
-    msg.innerHTML = '<span class="err">Informe a versão nova e selecione a pasta ou os arquivos do jogo.</span>';
+  if (!version || !sel.length){
+    msg.innerHTML = '<span class="err">Informe a versão nova e jogue a pasta inteira do jogo no passo 2.</span>';
     return;
   }
-  const paths = files.map(relPath);
-  const dup = paths.find((p,i) => paths.indexOf(p) !== i);
-  if (dup){
-    msg.innerHTML = '<span class="err">Arquivo repetido na seleção: ' + esc(dup) + '. Remova a cópia e tente de novo.</span>';
+  if (!analysis){ await analyze(); if (!analysis) return; }
+  if (curManifest && version === curManifest.version){
+    msg.innerHTML = '<span class="err">Essa versão já está no ar. Troque o número (sugestão: ' + esc(suggestVersion()) + ') para o launcher perceber a atualização.</span>';
     return;
   }
+  const subir = [...analysis.novos, ...analysis.alterados];
+  if (!subir.length && !analysis.removidos.length){
+    msg.innerHTML = '<span class="err">Nada mudou em relação à versão no ar — nenhum arquivo novo, alterado ou removido. Não há o que publicar.</span>';
+    return;
+  }
+  if (analysis.removidos.length && !confirm(
+      analysis.removidos.length + ' arquivo(s) que estão no ar NÃO estão nesta pasta e vão sair da atualização.\n\n' +
+      'Se você jogou a pasta inteira do build, isso é esperado. Se selecionou só alguns arquivos, cancele e jogue a pasta inteira.\n\nContinuar?')) return;
+  if (!sel.some(x => /\.exe$/i.test(x.rel)) && !confirm('Nenhum .exe nesta seleção. Publicar mesmo assim?')) return;
 
   $('publishBtn').disabled = true;
   $('prog').hidden = false;
   $('prog').value = 0;
-  const total = files.reduce((a,f) => a + f.size, 0);
+  const totalUp = Math.max(1, analysis.uploadBytes);
   let done = 0;
   const out = [];
   try{
-    for (const f of files){
-      const rel = relPath(f);
-      const hash = await sha256(await f.arrayBuffer());
+    for (const x of sel){
+      if (x.status === 'igual'){
+        // Reaproveita as partes que já estão no servidor — zero reenvio.
+        out.push({path: x.rel, size: x.file.size, sha256: x.hash, parts: x.old.parts});
+        continue;
+      }
       const parts = [];
-      if (f.size <= PART){
-        parts.push({url: await uploadPart('releases/' + version + '/' + rel, f), size: f.size});
-        done += f.size;
+      if (x.file.size <= PART){
+        msg.textContent = 'Enviando ' + x.rel + '…';
+        parts.push({url: await uploadPart('releases/' + version + '/' + x.rel, x.file), size: x.file.size});
+        done += x.file.size;
       }else{
-        for (let i = 0, off = 0; off < f.size; i++, off += PART){
-          const chunk = f.slice(off, off + PART);
-          msg.textContent = 'Enviando ' + rel + ' (parte ' + (i+1) + ')…';
-          parts.push({url: await uploadPart('releases/' + version + '/' + rel + '.part' + String(i).padStart(3,'0'), chunk), size: chunk.size});
+        for (let i = 0, off = 0; off < x.file.size; i++, off += PART){
+          const chunk = x.file.slice(off, off + PART);
+          msg.textContent = 'Enviando ' + x.rel + ' (parte ' + (i+1) + ')…';
+          parts.push({url: await uploadPart('releases/' + version + '/' + x.rel + '.part' + String(i).padStart(3,'0'), chunk), size: chunk.size});
           done += chunk.size;
-          $('prog').value = done / total * 100;
+          $('prog').value = done / totalUp * 100;
         }
       }
-      $('prog').value = done / total * 100;
-      msg.textContent = 'Enviando ' + rel + '…';
-      out.push({path: rel, size: f.size, sha256: hash, parts});
+      $('prog').value = done / totalUp * 100;
+      out.push({path: x.rel, size: x.file.size, sha256: x.hash, parts});
     }
 
     msg.textContent = 'Gerando o manifesto e colocando a versão no ar…';
@@ -418,12 +564,17 @@ if ($('publishBtn')) $('publishBtn').addEventListener('click', async () => {
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(j.error || 'Falha ao publicar a versão.');
 
-    msg.innerHTML = '<span class="ok">✅ Atualização ' + esc(version) + ' publicada! Quem abrir o launcher já vê o botão Atualizar.</span>';
+    msg.innerHTML = '<span class="ok">✅ Atualização ' + esc(version) + ' publicada! Subiram só ' + subir.length +
+      ' arquivo(s) (' + fmt(analysis.uploadBytes) + '); ' + analysis.iguais.length +
+      ' iguais foram reaproveitados. Quem abrir o launcher já vê o botão Atualizar.</span>';
+    curManifest = null; analysis = null; sel = [];
+    $('diffBox').innerHTML = ''; renderSel(); updatePublishBtn();
     refresh();
   }catch(e){
     msg.innerHTML = '<span class="err">Erro: ' + esc(e.message) + '</span>';
   }finally{
     $('publishBtn').disabled = false;
+    updatePublishBtn();
   }
 });
 </script>

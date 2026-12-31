@@ -188,21 +188,21 @@ footer a{text-decoration:none}
   <section id="inicio">
     <span class="pill">Launcher PC · Tempo real</span>
     <h1>Publicar atualização do AOL</h1>
-    <p class="lead">Cris, é aqui que a versão nova do jogo entra no launcher. Você sobe os arquivos uma única vez, clica em <b>Publicar atualização</b> e pronto: quem abrir o launcher já vê o botão <b>Atualizar</b>.</p>
+    <p class="lead">Cris, é aqui que a versão nova do jogo entra no launcher. Você joga a <b>pasta inteira do build</b> em <b>Atualizar</b>, o painel sobe <b>só os arquivos que mudaram</b> e pronto: quem abrir o launcher já vê o botão <b>Atualizar</b> (em até ~30s, sem fechar e reabrir).</p>
 
     <div class="card parchment">
       <h2>O que é necessário</h2>
       <ol class="steps">
-        <li><div><b>A pasta do jogo extraída</b>
-          O build PC aberto, com <code>Adventure Of Liberty.exe</code> e a pasta <code>Adventure Of Liberty_Data</code> dentro. Não suba o <code>.rar</code> fechado.</div></li>
-        <li><div><b>Um número de versão novo</b>
-          A cada atualização, um número diferente do anterior — por exemplo <code>2026.12.31</code> ou <code>1.0.1</code>. É a troca desse número que faz o botão Atualizar aparecer para o jogador.</div></li>
+        <li><div><b>A pasta inteira do build, do jeito que ela é</b>
+          Arraste a pasta toda — com todas as pastas dentro de pastas, <code>Adventure Of Liberty.exe</code>, <code>Adventure Of Liberty_Data</code> e o resto. Não precisa separar o que mudou nem subir o <code>.rar</code> fechado: o painel compara sozinho e <b>sobe só os arquivos novos ou alterados</b>; os iguais são reaproveitados e os que sumiram da pasta saem da atualização.</div></li>
+        <li><div><b>Um número de versão novo (já vem preenchido)</b>
+          O painel sugere a data do dia automaticamente. É a troca desse número que faz o botão Atualizar aparecer para o jogador — se publicar com o mesmo número da versão no ar, ele bloqueia e avisa.</div></li>
         <li><div><b>As notas da atualização</b>
           Um texto curto contando o que mudou, para o jogador ler no launcher.</div></li>
         <li><div><b>Publicar uma vez só</b>
           Arquivos e manifesto vão juntos no mesmo clique, em <a href="/atualizar.html"><b>Atualizar</b></a>. Não existe um segundo trabalho depois: terminou de enviar, a atualização já está no ar.</div></li>
       </ol>
-      <p class="mut" style="margin:16px 0 0">Arquivos grandes são divididos em partes automaticamente e cada arquivo é conferido por SHA-256. O jogador baixa só o que mudou em relação à versão que ele já tem.</p>
+      <p class="mut" style="margin:16px 0 0">Arquivos grandes são divididos em partes automaticamente e cada arquivo é conferido por SHA-256. Você sobe só o que mudou em relação à versão no ar — e o jogador também baixa só o que mudou em relação à versão que ele já tem.</p>
     </div>
 
     <div class="grid">
