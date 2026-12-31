@@ -1,0 +1,2 @@
+const {sb,json}=require('./_lib');
+module.exports=async(req,res)=>{try{const rows=await sb('/rest/v1/launcher_releases?is_current=eq.true&select=version,notes,files,total_size,exe,created_at&limit=1');const r=rows[0];if(!r)return json(res,200,{version:null,notes:'Nenhuma versão publicada ainda.',files:[],total_size:0,exe:null});json(res,200,{game:'Adventure of Liberty',version:r.version,notes:r.notes,exe:r.exe,total_size:Number(r.total_size),published_at:r.created_at,files:r.files});}catch(e){json(res,500,{error:e.message});}};

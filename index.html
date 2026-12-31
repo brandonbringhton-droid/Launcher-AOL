@@ -1,0 +1,104 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Launcher AOL — Painel do Cris</title><meta name="description" content="Painel de publicação do launcher PC do Adventure of Liberty: arquivos, manifesto e novidades em tempo real.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0906;--panel:#171208;--panel2:#201809;--gold:#d4af37;--gold2:#f3d27a;--ink:#f5ecd7;--mut:#c9b98f;--line:#4a3a17;--ok:#7ee2a0;--err:#ff9a9a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 500px at 50% -10%,#3a2a0d,transparent),var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+a{color:var(--gold2)}header{position:sticky;top:0;z-index:10;background:rgba(11,9,6,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:18px;padding:10px 18px;flex-wrap:wrap}
+nav .links{display:flex;gap:14px;flex:1;flex-wrap:wrap}nav a{text-decoration:none;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;font-size:14px;text-transform:uppercase}
+nav a:hover{color:#fff}.logo{height:52px;filter:drop-shadow(0 4px 14px rgba(212,175,55,.35))}
+.btn{display:inline-block;background:linear-gradient(180deg,#fff,#e8e2d2);color:#171208;border:0;padding:12px 22px;font-family:Cinzel,serif;font-weight:900;letter-spacing:.05em;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);cursor:pointer;text-decoration:none}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold))}.btn:disabled{opacity:.45;cursor:not-allowed}
+main{max-width:1200px;margin:auto;padding:28px 18px 70px}h1,h2{font-family:Cinzel,serif}h1{font-size:clamp(28px,5vw,46px);margin:8px 0}h2{color:var(--gold2)}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}.mut{color:var(--mut)}ol li{margin:8px 0;line-height:1.55}
+input,textarea{width:100%;background:#0e0b06;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;margin:6px 0 14px;font:inherit}
+label{font-weight:600}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+progress{width:100%;height:18px;accent-color:var(--gold)}pre{background:#0e0b06;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;max-height:320px;font-size:12px}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
+.ok{color:var(--ok)}.err{color:var(--err)}footer{text-align:center;color:var(--mut);padding:30px}
+@media(max-width:700px){.logo{height:40px}nav{gap:10px}}
+</style></head><body>
+<header><nav>
+<div class="links"><a href="#painel">Painel</a><a href="#arquivos">Arquivos</a><a href="#manifesto">Manifesto</a><a href="#novidades">Novidades</a></div>
+<img class="logo" src="/assets/logo-aol.webp" alt="Adventure of Liberty">
+<div class="links" style="justify-content:flex-end"><a href="https://www.adventureofliberty.com" target="_blank" rel="noopener">Ver site</a><a href="https://wiki.adventureofliberty.com" target="_blank" rel="noopener">Ver wiki</a></div>
+</nav></header>
+<main>
+<p class="pill">LAUNCHER PC · TEMPO REAL</p>
+<h1>Painel de publicação do Launcher AOL</h1>
+<p class="mut">Cris, aqui você publica uma versão nova do jogo e ela chega na hora para quem abre o launcher: o botão <b>Atualizar</b> aparece sozinho quando a versão muda.</p>
+
+<section class="card" id="painel"><h2>📌 O que é necessário (leia primeiro)</h2>
+<ol>
+<li><b>Os arquivos do jogo extraídos</b> — a pasta do build PC (com <code>Adventure Of Liberty.exe</code> e a pasta <code>Adventure Of Liberty_Data</code>), <b>não</b> o <code>.rar</code> fechado. Selecione a pasta inteira no botão abaixo.</li>
+<li><b>Um número de versão novo</b> a cada atualização (ex.: <code>2026.12.31</code> ou <code>1.0.1</code>). É ele que faz o botão Atualizar aparecer.</li>
+<li><b>Notas da atualização</b> — o que mudou, em texto curto para o jogador.</li>
+<li>A senha do painel (peça ao Kaue). Arquivos grandes são divididos em partes automaticamente e conferidos por SHA-256.</li>
+</ol>
+<p class="mut">Limite do plano gratuito atual: o armazenamento guarda cerca de 1 GB e o tráfego mensal é limitado — para muitos jogadores, o próximo passo é mover os arquivos para um CDN/Releases. O manifesto e as notícias já ficam em tempo real aqui.</p>
+<div class="row"><span>Versão atual no ar:</span><b id="curVer">carregando…</b><span id="curInfo" class="mut"></span></div>
+</section>
+
+<section class="card"><h2>🔐 Entrar no painel</h2>
+<div class="row"><input id="pwd" type="password" placeholder="Senha do painel" style="max-width:340px;margin:0"><button class="btn gold" id="loginBtn">Entrar</button><span id="loginMsg"></span></div>
+</section>
+
+<section class="card" id="arquivos"><h2>⬆️ Subir arquivos e publicar versão</h2>
+<label>Versão nova</label><input id="version" placeholder="Ex.: 2026.12.31">
+<label>Notas da atualização</label><textarea id="notes" rows="3" placeholder="O que mudou nesta versão…"></textarea>
+<label>Pasta do jogo extraída</label>
+<input id="folder" type="file" webkitdirectory directory multiple>
+<p class="mut" id="selInfo">Nenhuma pasta selecionada.</p>
+<progress id="prog" value="0" max="100" hidden></progress>
+<p id="upMsg"></p>
+<button class="btn gold" id="publishBtn">Publicar versão (manifesto + arquivos)</button>
+</section>
+
+<section class="card" id="manifesto"><h2>📜 Manifesto (o que o launcher lê)</h2>
+<p class="mut">O launcher consulta este endereço ao abrir. Se a versão for diferente da instalada, mostra <b>Atualizar</b>, baixa só os arquivos cujo SHA-256 mudou, junta as partes dos arquivos grandes e libera o <b>Jogar</b>.</p>
+<div class="row"><code id="manifestUrl"></code><button class="btn" id="copyBtn">Copiar URL</button><button class="btn" id="refreshBtn">Atualizar prévia</button></div>
+<pre id="manifestPre">carregando…</pre>
+<h3>Versões publicadas</h3><div id="releases" class="mut">—</div>
+</section>
+
+<section class="grid" id="novidades">
+<div class="card"><h2>📰 Últimas novidades</h2><div id="newsList" class="mut">carregando…</div>
+<p><a href="https://www.adventureofliberty.com/novidades" target="_blank" rel="noopener">Todas as novidades no site oficial →</a></p></div>
+<div class="card"><h2>✍️ Publicar novidade no launcher</h2>
+<label>Título</label><input id="nTitle" placeholder="Ex.: Nova atualização disponível!">
+<label>Texto</label><textarea id="nBody" rows="3"></textarea>
+<label>Link (opcional)</label><input id="nUrl" placeholder="https://www.adventureofliberty.com/novidades/…">
+<button class="btn gold" id="newsBtn">Publicar novidade</button> <span id="newsMsg"></span></div>
+</section>
+</main>
+<footer>Adventure of Liberty · Launcher PC · <a href="https://www.adventureofliberty.com">Site</a> · <a href="https://wiki.adventureofliberty.com">Wiki</a></footer>
+<script>
+const $=id=>document.getElementById(id);const PART=40*1024*1024;
+$('manifestUrl').textContent=location.origin+'/api/manifest';
+const fmt=n=>n>1e9?(n/1e9).toFixed(2)+' GB':n>1e6?(n/1e6).toFixed(1)+' MB':Math.round(n/1e3)+' KB';
+async function refresh(){try{const m=await(await fetch('/api/manifest')).json();$('curVer').textContent=m.version||'nenhuma ainda';$('curInfo').textContent=m.version?`· ${m.files.length} arquivos · ${fmt(m.total_size)}`:'';$('manifestPre').textContent=JSON.stringify(m,null,2).slice(0,6000);}catch(e){$('manifestPre').textContent='Erro: '+e.message}
+try{const r=await(await fetch('/api/release')).json();$('releases').innerHTML=r.releases?.length?r.releases.map(x=>`<p>${x.is_current?'⭐':'•'} <b>${x.version}</b> — ${fmt(x.total_size)} — ${new Date(x.created_at).toLocaleString('pt-BR')}<br><span class="mut">${x.notes||''}</span></p>`).join(''):'Nenhuma versão publicada ainda.';}catch{}
+try{const n=await(await fetch('/api/news')).json();$('newsList').innerHTML=n.news?.length?n.news.map(x=>`<p><b>${x.title}</b><br>${x.body||''}${x.url?`<br><a href="${x.url}" target="_blank" rel="noopener">Ler mais</a>`:''}</p>`).join(''):'Nenhuma novidade publicada no launcher ainda.';}catch{}}
+refresh();
+$('refreshBtn').onclick=refresh;$('copyBtn').onclick=()=>navigator.clipboard.writeText($('manifestUrl').textContent);
+$('loginBtn').onclick=async()=>{const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('pwd').value})});const j=await r.json();$('loginMsg').innerHTML=r.ok?'<span class="ok">✅ Entrou. Agora pode publicar.</span>':`<span class="err">${j.error}</span>`;};
+$('folder').onchange=e=>{const f=[...e.target.files];$('selInfo').textContent=f.length?`${f.length} arquivos · ${fmt(f.reduce((a,x)=>a+x.size,0))}`:'Nenhuma pasta selecionada.';};
+async function sha256(buf){const h=await crypto.subtle.digest('SHA-256',buf);return[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('');}
+async function uploadPart(path,blob){const r=await fetch('/api/upload-url',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path})});const j=await r.json();if(!r.ok)throw new Error(j.error||'login necessário');const u=await fetch(j.signedUrl,{method:'PUT',headers:{'Content-Type':'application/octet-stream','x-upsert':'true'},body:blob});if(!u.ok)throw new Error('upload falhou: '+u.status);return j.publicUrl;}
+$('publishBtn').onclick=async()=>{const version=$('version').value.trim();const files=[...$('folder').files];const msg=$('upMsg');
+if(!version||!files.length){msg.innerHTML='<span class="err">Informe a versão e selecione a pasta do jogo.</span>';return;}
+$('publishBtn').disabled=true;$('prog').hidden=false;const out=[];let done=0;const total=files.reduce((a,f)=>a+f.size,0);
+try{for(const f of files){const rel=(f.webkitRelativePath||f.name).split('/').slice(1).join('/')||f.name;const buf=await f.arrayBuffer();const hash=await sha256(buf);const parts=[];
+if(f.size<=PART){const url=await uploadPart(`releases/${version}/${rel}`,f);parts.push({url,size:f.size});}
+else{for(let i=0,off=0;off<f.size;i++,off+=PART){const chunk=f.slice(off,off+PART);const url=await uploadPart(`releases/${version}/${rel}.part${String(i).padStart(3,'0')}`,chunk);parts.push({url,size:chunk.size});done+=chunk.size;$('prog').value=done/total*100;msg.textContent=`Enviando ${rel} (parte ${i+1})…`;}}
+if(f.size<=PART){done+=f.size;$('prog').value=done/total*100;msg.textContent=`Enviando ${rel}…`;}
+out.push({path:rel,size:f.size,sha256:hash,parts});}
+msg.textContent='Publicando manifesto…';
+const exe=(out.find(f=>/\.exe$/i.test(f.path))||{}).path||'Adventure Of Liberty.exe';
+const r=await fetch('/api/release',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({version,notes:$('notes').value,files:out,exe})});const j=await r.json();if(!r.ok)throw new Error(j.error);
+msg.innerHTML=`<span class="ok">✅ Versão ${version} no ar! Quem abrir o launcher já vê o botão Atualizar.</span>`;refresh();
+}catch(e){msg.innerHTML=`<span class="err">Erro: ${e.message}</span>`;}finally{$('publishBtn').disabled=false;}};
+$('newsBtn').onclick=async()=>{const r=await fetch('/api/news-admin',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({title:$('nTitle').value,body:$('nBody').value,url:$('nUrl').value})});const j=await r.json();$('newsMsg').innerHTML=r.ok?'<span class="ok">✅ Publicada</span>':`<span class="err">${j.error}</span>`;if(r.ok)refresh();};
+</script></body></html>
