@@ -85,7 +85,7 @@ No **Início** do painel: **Baixar Launcher Experimental PC**.
 
 O Setup pede o idioma (Português / English / Español / Filipino),
 mostra os termos (só Termos + Privacidade são obrigatórios), deixa
-escolher a pasta, instala o jogo + launcher e no final tem
+instala o jogo + launcher sempre em `C:\Adventure of Liberty`, cria o atalho na Área de Trabalho apontando pra essa pasta e no final tem
 **"Abrir o launcher ao fechar"**.
 
 > ⚠️ **Aviso do Windows (SmartScreen):** como o programa ainda não tem
@@ -97,7 +97,7 @@ escolher a pasta, instala o jogo + launcher e no final tem
 
 ### Checklist rápido de teste
 
-- [ ] Setup abre no seletor de idioma e instala na pasta escolhida
+- [ ] Setup abre no seletor de idioma e instala em `C:\Adventure of Liberty`, com atalho na Área de Trabalho
 - [ ] Launcher abre, mostra a versão no ar e a bolinha do servidor
 - [ ] Notícias aparecem e o clique abre a notícia no site
 - [ ] Publicar uma build de teste no painel → botão **ATUALIZAR**
