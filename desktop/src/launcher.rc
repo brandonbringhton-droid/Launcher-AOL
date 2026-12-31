@@ -1,0 +1,33 @@
+101 ICON "aol.ico"
+201 RCDATA "bg.jpg"
+202 RCDATA "logo.png"
+204 RCDATA "launcher-bg.png"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041604b0"
+    BEGIN
+      VALUE "CompanyName", "Adventure of Liberty"
+      VALUE "FileDescription", "Adventure of Liberty Launcher"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", "AOL-Launcher"
+      VALUE "LegalCopyright", "Copyright (C) 2026 Adventure of Liberty"
+      VALUE "OriginalFilename", "AOL-Launcher.exe"
+      VALUE "ProductName", "Adventure of Liberty"
+      VALUE "ProductVersion", "1.0.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x416, 1200
+  END
+END
