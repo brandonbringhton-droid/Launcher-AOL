@@ -36,7 +36,7 @@ jobs:
 
       - name: Build Setup + Launcher (x64 and x86)
         working-directory: desktop
-        run: ./build.sh
+        run: bash ./build.sh
 
       - name: Verify PE architectures
         working-directory: desktop/dist
