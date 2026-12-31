@@ -1,0 +1,6 @@
+dist/
+build/
+*.res
+*.pdb
+*.lib
+.setup-tmp.rc
