@@ -1,0 +1,2199 @@
+{
+  "version": "2026.12.29",
+  "notes": "Vers\u00e3o atual do AOL PC (29/12/2026) publicada no launcher.",
+  "exe": "Adventure Of Liberty.exe",
+  "total_size": 453028167,
+  "files": [
+    {
+      "path": "Adventure Of Liberty.exe",
+      "size": 667648,
+      "sha256": "352c5bf02cb9fbda5e8fcecbf68385c020e9f0c1eff023de6179c3fd062ec231",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty.exe",
+          "size": 667648
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_BurstDebugInformation_DoNotShip/Data/Plugins/x86_64/lib_burst_generated.txt",
+      "size": 195172,
+      "sha256": "7ca57530c67a1728affa282453fd796e22f4981ee0f026a004d738efc541d53b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_BurstDebugInformation_DoNotShip/Data/Plugins/x86_64/lib_burst_generated.txt",
+          "size": 195172
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Assembly-CSharp.dll",
+      "size": 1621504,
+      "sha256": "3541f7e1f43a612d83e026699c2cb036c9dae8b6a4a4b753a4a15c18fe536517",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Assembly-CSharp.dll",
+          "size": 1621504
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/FishNet.CodeAnalysis.dll",
+      "size": 5120,
+      "sha256": "e56a24a6fe023c324d65dfc4c79b19492f052d011e8bbd45051846be6e05092f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/FishNet.CodeAnalysis.dll",
+          "size": 5120
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/FishNet.Runtime.dll",
+      "size": 834048,
+      "sha256": "6ab437a055fe26f710e5bea48ed57c8eaa0c76374033184fe522d172175d9e28",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/FishNet.Runtime.dll",
+          "size": 834048
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/GameKit.Dependencies.dll",
+      "size": 81920,
+      "sha256": "da894d456a8c9e6b273fda2dc640d9332b88dd59c59d4bec30896d4875712604",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/GameKit.Dependencies.dll",
+          "size": 81920
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/MCPForUnity.Runtime.dll",
+      "size": 32768,
+      "sha256": "840c98ed2861c2bdec94fd4d38b00af46745129881c78b3157dc7c4733decd0b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/MCPForUnity.Runtime.dll",
+          "size": 32768
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Mono.Security.dll",
+      "size": 241152,
+      "sha256": "9838776992dc44ebe2aff2e9ec52c292024f5464542897aa5d29429a921437b9",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Mono.Security.dll",
+          "size": 241152
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Newtonsoft.Json.dll",
+      "size": 691712,
+      "sha256": "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Newtonsoft.Json.dll",
+          "size": 691712
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/SynapseSocket.dll",
+      "size": 133120,
+      "sha256": "f65d03e1723f392e3be113a87903d2b0ef84e914568c3e35d109ae9940851a00",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/SynapseSocket.dll",
+          "size": 133120
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.ComponentModel.Composition.dll",
+      "size": 257024,
+      "sha256": "a30fdde214493b540a5a169aa1729ff494d46f519d9c9a036746967c0845e764",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.ComponentModel.Composition.dll",
+          "size": 257024
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Configuration.dll",
+      "size": 124928,
+      "sha256": "223a6629bb9debb0327082da3e525860e734f231274d0f6bb83a164df778b779",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Configuration.dll",
+          "size": 124928
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Core.dll",
+      "size": 1113088,
+      "sha256": "db725196b862d96beefb95bbb6693f892a12dc401b5c044660d13789e45c255d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Core.dll",
+          "size": 1113088
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Data.DataSetExtensions.dll",
+      "size": 29696,
+      "sha256": "1d6f66f38cabd57b3d099804593ce5144e22921871dfdf0d6487a4bc725b9c8b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Data.DataSetExtensions.dll",
+          "size": 29696
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Data.dll",
+      "size": 2125312,
+      "sha256": "f1e0909723a04b1b8ba3630593893e1a4683b391349b79697b8958d7e897a68f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Data.dll",
+          "size": 2125312
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Drawing.dll",
+      "size": 489984,
+      "sha256": "630aeba7b15de154e6faf86270eaaf6921ab2b5e9dd2273382e3a0df8ed918ad",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Drawing.dll",
+          "size": 489984
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.EnterpriseServices.dll",
+      "size": 44544,
+      "sha256": "e0bd4c9aa95b3264e2bc5c43404637447de098829be95d5364a50c286651ede1",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.EnterpriseServices.dll",
+          "size": 44544
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "size": 18432,
+      "sha256": "738c6ea02bb89c69473f8e128f077cb6f7d62b04e7928e0e244ea7a991e65853",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.IO.Compression.FileSystem.dll",
+          "size": 18432
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.IO.Compression.dll",
+      "size": 114688,
+      "sha256": "11877b20d2c14bb0eb208f3e20f102ddd3c78b8c5d18edcea935dd5960e48449",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.IO.Compression.dll",
+          "size": 114688
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.IO.Hashing.dll",
+      "size": 50488,
+      "sha256": "ac7ac3e83805b0b621c48b90543dc733c9a89106835278618357d6187e3da74e",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.IO.Hashing.dll",
+          "size": 50488
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Memory.dll",
+      "size": 4608,
+      "sha256": "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Memory.dll",
+          "size": 4608
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Net.Http.dll",
+      "size": 122880,
+      "sha256": "31dd2ec15094027cb78457421633e24f8272a5d83792bd02f5c483339fdc948a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Net.Http.dll",
+          "size": 122880
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Numerics.dll",
+      "size": 119296,
+      "sha256": "5ac2ed1d8235e6e27a7527fc159a852b1391854e35589746276377847228eb62",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Numerics.dll",
+          "size": 119296
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+      "size": 18024,
+      "sha256": "01748200f2400c742aa689f1f5101bd6298efdfd92c00c18f4fa473847235ba9",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+          "size": 18024
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Runtime.Serialization.dll",
+      "size": 934400,
+      "sha256": "5b7219b02b2724941f532f6806cc6402b7b413be0161f8994364ebb80b045330",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Runtime.Serialization.dll",
+          "size": 934400
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Runtime.dll",
+      "size": 12288,
+      "sha256": "e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Runtime.dll",
+          "size": 12288
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Security.dll",
+      "size": 320000,
+      "sha256": "a51236aca52e7f43a5d236667aeee4c29b74f05e70ed4e66f23bd01f1219471d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Security.dll",
+          "size": 320000
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.ServiceModel.Internals.dll",
+      "size": 215040,
+      "sha256": "10362190426d7f2feb552223ebcec5dea0fb33c2ec2e4b512832ddbad2d3fbea",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.ServiceModel.Internals.dll",
+          "size": 215040
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Transactions.dll",
+      "size": 35328,
+      "sha256": "8a962b8b8a99a111bd765d090cf27605f0e84911354d7b272cd2ef484bd117c7",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Transactions.dll",
+          "size": 35328
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Xml.Linq.dll",
+      "size": 136704,
+      "sha256": "eee68bc1879f7a5007752aa31db5640a6ec8f5f18aecd40c92d38989758f795b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Xml.Linq.dll",
+          "size": 136704
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.Xml.dll",
+      "size": 3160064,
+      "sha256": "22362d813e444a18592ec32a56731dd4265362bc8b2c2aab76a1816f2d7d679e",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.Xml.dll",
+          "size": 3160064
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/System.dll",
+      "size": 2641920,
+      "sha256": "c3c900393effd00a0d36f1dfd317ffe0f19744aad0c3d9c0b10e5f4d5a00bdd7",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/System.dll",
+          "size": 2641920
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.AI.Navigation.dll",
+      "size": 31744,
+      "sha256": "0ec12b1b19546d4c9ffe9e880539425f81fb71fbd52dadccc136d9e7c0451abb",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.AI.Navigation.dll",
+          "size": 31744
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.Burst.Unsafe.dll",
+      "size": 5632,
+      "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.Burst.Unsafe.dll",
+          "size": 5632
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.Burst.dll",
+      "size": 304640,
+      "sha256": "c8cf7c370839f8e1ede6d54fae815bd3db368b872cfa68b5c59aaf88233b711f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.Burst.dll",
+          "size": 304640
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+      "size": 5120,
+      "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+          "size": 5120
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.Collections.dll",
+      "size": 452096,
+      "sha256": "54b7af08f755d745660eb5dd21b852f199f6f24eac212e0b1a73354e7ef78cd2",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.Collections.dll",
+          "size": 452096
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.InputSystem.ForUI.dll",
+      "size": 16384,
+      "sha256": "6084da1fb0380fdd613e078f66e8f0a53505fc89e67a0b2af948ef8500b1468d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.InputSystem.ForUI.dll",
+          "size": 16384
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.InputSystem.dll",
+      "size": 1137152,
+      "sha256": "75db7d41c02f9078e7f69e9132d14e96540dc9d5e8a6066edc61b8a5c1dc0061",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.InputSystem.dll",
+          "size": 1137152
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+      "size": 5120,
+      "sha256": "4b43f01a1fa3d215de9b6c6f67786ae22f15a88485178526a9c2c5ec5217b4cf",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+          "size": 5120
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll",
+      "size": 4096,
+      "sha256": "f9ee9a4d9420ad65603719ccd36af0f55c4231d9957a217f17c88c85808f3195",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll",
+          "size": 4096
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.Mathematics.dll",
+      "size": 752640,
+      "sha256": "8256ca51613b9d38474d864dc9fe0d0397e538ef6665f722471a6832c6614e1d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.Mathematics.dll",
+          "size": 752640
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.PathTracing.Runtime.dll",
+      "size": 152064,
+      "sha256": "f899263d85a498f49b3730fe7f4b401a4b271ae5f1eed21106e12bc0b5bc4c1d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.PathTracing.Runtime.dll",
+          "size": 152064
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+      "size": 9216,
+      "sha256": "3ad4f9d9c8319ed2c43bfd92e67426e30fd1125d3adc18dfd281cf588582adf6",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+          "size": 9216
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll",
+      "size": 5632,
+      "sha256": "18847ad0a77042f1d69ba2d05f939f3f01550821fa83591a42dfff059702ac02",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll",
+          "size": 5632
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+      "size": 1207808,
+      "sha256": "8dbf0c373b923a3ab8fa0cb109dfbdaaa718daa4a3f55becca15a5286ce42b20",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+          "size": 1207808
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+      "size": 4608,
+      "sha256": "3377c1d8ecf8e5b50e8f594bb5e80ad3ea8b7c77a9cd92e791cd337520b165be",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+          "size": 4608
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll",
+      "size": 236032,
+      "sha256": "a03e315fc4a73d282d2c753e33a762c285ef96207ddd4583b658de81bbb3f7af",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll",
+          "size": 236032
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+      "size": 4608,
+      "sha256": "8ee0a941a29f4036d24b02ded464b66e6105658fface1f2b6f4c81ddc44ca476",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+          "size": 4608
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll",
+      "size": 235520,
+      "sha256": "dd1b552c27fea4a29d96f37f3dfdd1ea287dc9a07bfdbee3f84db34854eb4814",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll",
+          "size": 235520
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll",
+      "size": 5632,
+      "sha256": "403f3e64cf2476fff58dcdf2968419894196e65158292c76988b39cc5f13f989",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll",
+          "size": 5632
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll",
+      "size": 765440,
+      "sha256": "0c5068d4c242f716ce977bfeb01ceab5e844947f1c7b81844e41d09f0ebcb95e",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll",
+          "size": 765440
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll",
+      "size": 4608,
+      "sha256": "73ab4b253cb695195f045ceb871fafad9537c00d1ec18b87bc5e506568e36ac9",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll",
+          "size": 4608
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.Scripting.dll",
+      "size": 74672,
+      "sha256": "4703426fe3f2018eccd5a1409a7c29b64d82dd3704f6dac57c8c11eef80f5cbb",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.Scripting.dll",
+          "size": 74672
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.SurfaceCache.Runtime.dll",
+      "size": 4096,
+      "sha256": "b6229c94db54270318511c53bc6abefa2b803db76dbed54acea9506ee514f722",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.SurfaceCache.Runtime.dll",
+          "size": 4096
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.TextMeshPro.dll",
+      "size": 448000,
+      "sha256": "0f594be19bb55689a6959a5e7243c55bfb042ecbcaa99e4c5b57d1654f2df8ff",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.TextMeshPro.dll",
+          "size": 448000
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll",
+      "size": 101376,
+      "sha256": "b87551acdda4f536b7d6c7b48ea4f88309a75b3931974bcd9ca8c57c0670dc67",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll",
+          "size": 101376
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AIModule.dll",
+      "size": 75688,
+      "sha256": "61bc8bbc7c9f33d00b66ef58bf4b1d1b043b367a4063941ef3f67df535bac0a2",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AIModule.dll",
+          "size": 75688
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AMDModule.dll",
+      "size": 21928,
+      "sha256": "552831e5e324ec4cef61ce3b03c303fdae7ebaec1633790a89be6bce147cca3e",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AMDModule.dll",
+          "size": 21928
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ARModule.dll",
+      "size": 26024,
+      "sha256": "2d37ca5d6d637e037342a0f538adcd4d0dcb2ddc0ff97c90a6dbb06971a08bad",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ARModule.dll",
+          "size": 26024
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "size": 48552,
+      "sha256": "aa268dca768e685eff7d54072f6b9a2f3ed10b216c350ac57eed6b6cb635cb32",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AccessibilityModule.dll",
+          "size": 48552
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+      "size": 116136,
+      "sha256": "b76b51e7839d028add67d9bb5b51a455fde9e2cfff736cc3e6610290e32a5de2",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+          "size": 116136
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "size": 114600,
+      "sha256": "eb7326876f87f6c37fb25e4c389f7849dda4105c9506a156029c763953c78d04",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+          "size": 114600
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AnimationModule.dll",
+      "size": 216496,
+      "sha256": "bcd616dc812bd4d72bd9867389feda5c4dad15401c8b0b9f0fd83b59b82bb8e3",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AnimationModule.dll",
+          "size": 216496
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "size": 41384,
+      "sha256": "5816606ed8fccadff389a5ab703e094bc38246be907d87ead3cdcb4803a6f7e7",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AssetBundleModule.dll",
+          "size": 41384
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.AudioModule.dll",
+      "size": 139176,
+      "sha256": "f28a4f0d29b1e2cf94a0275f192bc4792aa3017cf5fadddb5b276f3d5a7bc47d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.AudioModule.dll",
+          "size": 139176
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ClothModule.dll",
+      "size": 36776,
+      "sha256": "c93e847759f1f10a2b925ef6cb1c4b5a9851586ffca945a11d1d45f5600e4ad0",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ClothModule.dll",
+          "size": 36776
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "size": 28592,
+      "sha256": "3f44c6bc50359821828efee7e3ddb51fab03cbdcbe141ed9d5cb0e31e3b51706",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ClusterInputModule.dll",
+          "size": 28592
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "size": 27056,
+      "sha256": "42a3d46d613bdc17d2c742f2b6fa76c3c6094a03f78318f7ec8e7a8700261179",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+          "size": 27056
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ContentLoadModule.dll",
+      "size": 33704,
+      "sha256": "b042fc6164d5499ecdb8ed52bb48efdb8efb6f1e8c320d35c86bf86d2c488867",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ContentLoadModule.dll",
+          "size": 33704
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.CoreModule.dll",
+      "size": 1997736,
+      "sha256": "8c37a3042eb10b69c8386ee4e6e53b161ccf3f1861d4e62b4998a6714160ea7b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.CoreModule.dll",
+          "size": 1997736
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "size": 27048,
+      "sha256": "a95cf9461e50f9a4426b1e30beffff1ee1fb9c5bd859a731088d3f87c1fa8d3d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.CrashReportingModule.dll",
+          "size": 27048
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "size": 32176,
+      "sha256": "fcf99a6fa86d56556f26064645735996693aa5f4196321aee3f7edad8bde0abb",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.DSPGraphModule.dll",
+          "size": 32176
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.DirectorModule.dll",
+      "size": 41392,
+      "sha256": "be81aed693049888b4297b11d29ba5103d377450b4fa126353b73d116b0ad355",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.DirectorModule.dll",
+          "size": 41392
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.GIModule.dll",
+      "size": 24488,
+      "sha256": "63b081bc21d6c27ebbfc82af3ecf41d1e98ce35f784e75a92fbc4d30d1c6c62a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.GIModule.dll",
+          "size": 24488
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "size": 44968,
+      "sha256": "d4b1d51dae63607f512604e4c5ab61edc51913fc9cec572b4540aa5ad4b5ef15",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.GameCenterModule.dll",
+          "size": 44968
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+      "size": 14248,
+      "sha256": "8fda10c2c33520801e31578eb7bf0f44a059674d550621798da7ea816ad2baaf",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+          "size": 14248
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.GridModule.dll",
+      "size": 30640,
+      "sha256": "c644ffcb4a4e747ee49288245dfb1340b29dbba89e4fb7d6225bf32f77a5261c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.GridModule.dll",
+          "size": 30640
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+      "size": 106416,
+      "sha256": "764f96bc5f9383d11211ee50efc8e8eb73783b78396ef58d0c62c638d229bb0a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+          "size": 106416
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.HierarchyModule.dll",
+      "size": 97712,
+      "sha256": "fd47abdd015db2d514731e1452df8903a0fe16d69fca87b661655a182cad5462",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.HierarchyModule.dll",
+          "size": 97712
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "size": 24488,
+      "sha256": "2680fdfbb33cd0751caefd061e5387d5b9fdc059af01526b5bbe0404f3c00857",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.HotReloadModule.dll",
+          "size": 24488
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "size": 180144,
+      "sha256": "f0c11e6425aa14ec09d27cfc3a87ece4b1aa30cf8acf38dc4c6650825bf6deca",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.IMGUIModule.dll",
+          "size": 180144
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.IdentifiersModule.dll",
+      "size": 15280,
+      "sha256": "33675a3e40130d30a03764f642fee0fe00f3f75e9771fc45759f6a4aeb363e7f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.IdentifiersModule.dll",
+          "size": 15280
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "size": 31656,
+      "sha256": "085be9a09279b21ecb4b201e9e28b720f1702dea0f8e5e2356dd66c84e9c7099",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ImageConversionModule.dll",
+          "size": 31656
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.InputForUIModule.dll",
+      "size": 55720,
+      "sha256": "94dabe332d8ff659dc87b32190fab827f7b3173cebc859267b97d3dfbbfa2163",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.InputForUIModule.dll",
+          "size": 55720
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "size": 40872,
+      "sha256": "030951c85cfcdac4e45db6fe501f52a09277afdc5176a13dd475d87c97258f3a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.InputLegacyModule.dll",
+          "size": 40872
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.InputModule.dll",
+      "size": 29096,
+      "sha256": "dc17fe30c60ba109468f054101d3fd7bec2f605403305b18068f4d241355def4",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.InputModule.dll",
+          "size": 29096
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.InsightsModule.dll",
+      "size": 14256,
+      "sha256": "df22fb07f97122fffbfb5814c10b58205ae536db7be5a70a48d6897c38bac6b1",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.InsightsModule.dll",
+          "size": 14256
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "size": 27560,
+      "sha256": "aa9dfd40d610e567570829b17c428d132e196c1c312950fc082f9c3a05d06553",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+          "size": 27560
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "size": 27560,
+      "sha256": "ff00443dcb0ac0a664b743f7a71b2a7517465548420735e51619fd59c67d1a2a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.LocalizationModule.dll",
+          "size": 27560
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.MarshallingModule.dll",
+      "size": 83368,
+      "sha256": "9351865d0e174713906ec094503dcd283668fe99c201150c8a482ccfb0ae015f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.MarshallingModule.dll",
+          "size": 83368
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.MultiplayerModule.dll",
+      "size": 18352,
+      "sha256": "828b1093306f6f2a10dacdcd7445d21fbd035cc7370916e40f3d1cb00634918f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.MultiplayerModule.dll",
+          "size": 18352
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.NVIDIAModule.dll",
+      "size": 39344,
+      "sha256": "3f9fd47931872f957c7c5cb4bd7ba35aa44f28769a55fc87c9414e8ac86f2301",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.NVIDIAModule.dll",
+          "size": 39344
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "size": 167848,
+      "sha256": "fecddeb676cd66b9b134059e02c41e31b074d645e81d97c86506c8c5d0bef4f6",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+          "size": 167848
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "size": 25512,
+      "sha256": "33d32e245de85393f357efd75c7f90687b7c26c4cba843498b5f7fbc47ad1352",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+          "size": 25512
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "size": 586152,
+      "sha256": "2f1ca04650c7d2cd5c2ff930f384a599307b3b07c79c797bbe1e60e126411443",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.Physics2DModule.dll",
+          "size": 586152
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+      "size": 14256,
+      "sha256": "54d39d716fa29af33c53a7ba2869481b1cd349000c03308618bb6ae7bb7d557d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+          "size": 14256
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "size": 177064,
+      "sha256": "d085614f4e3b07b73fc2c2978b4a5565e0c0380bcd40bc35341170d410dd9d26",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.PhysicsModule.dll",
+          "size": 177064
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.PropertiesModule.dll",
+      "size": 124328,
+      "sha256": "3eaadb20e667161654fef3705fdee73a054049aaaff1fc11ba6d4a96ca09390f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.PropertiesModule.dll",
+          "size": 124328
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+      "size": 26024,
+      "sha256": "ccd5a85059e04b844fe5cc5eccc55dc0266d4aaedc1af60e795d76f30ed105fc",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+          "size": 26024
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "size": 24488,
+      "sha256": "b34479c14809b85958d00fc25fa433356d031e2accc46fcaf210421060966aff",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+          "size": 24488
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "size": 26544,
+      "sha256": "29abd9808e97c260c95cbda89660f69679bfb6c137e45ecea0f88a4eb8cecb09",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+          "size": 26544
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ScriptingModule.dll",
+      "size": 26536,
+      "sha256": "6045c76cfbce4c7080ae06301fd4214d68d1435e0dcf7f9c2a3017ade4b1736f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ScriptingModule.dll",
+          "size": 26536
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+      "size": 24488,
+      "sha256": "28a76e952275686ae3899369e15d5f463662a3529f9deb5bc60813c7903d7904",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+          "size": 24488
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+      "size": 36784,
+      "sha256": "1399dfd3d3a926bb0d33e12f3378c7feeed5b63738e621545c02d996f1bff371",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+          "size": 36784
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "size": 29104,
+      "sha256": "210bef1baceac9c5161b3b413da06ac69cfe75477202cc043245c87f26ddd2a0",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+          "size": 29104
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "size": 32168,
+      "sha256": "475a94959d9b541595f862f8ab371db572b316976a2973f52735e419a135e3cf",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+          "size": 32168
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.StreamingModule.dll",
+      "size": 26544,
+      "sha256": "3b66295ddb31a0e02a0f2b025de3a85cdaee6df8af635b96efe838933cfc4413",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.StreamingModule.dll",
+          "size": 26544
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "size": 29616,
+      "sha256": "975241fb6d6cf492c4bcfae53cc72e1f1336bc673fd5562207df15d8b1f31394",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.SubstanceModule.dll",
+          "size": 29616
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "size": 41384,
+      "sha256": "4e4579b6ae06a4458df6579c8940687100bf8d242cdb6dc99bd44d2a5acf41ca",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.SubsystemsModule.dll",
+          "size": 41384
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TLSModule.dll",
+      "size": 31664,
+      "sha256": "108aa73028a293554087d569dd355828cc9fffc1c5d3577f0a5f3f46fc92f3d2",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TLSModule.dll",
+          "size": 31664
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TerrainModule.dll",
+      "size": 129448,
+      "sha256": "59371925c3c1ad081c5eb0697055bf85e660456dabd28640aa1f8bf761830be3",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TerrainModule.dll",
+          "size": 129448
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "size": 26032,
+      "sha256": "7df8060055c3f3d4ca128e8524693f96918da3df542db3a0053228d592599824",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+          "size": 26032
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+      "size": 77744,
+      "sha256": "e573417a01df6839eadeef0c923f452be3d0aeeb6cb492e28a5b2c4073d39f74",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+          "size": 77744
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+      "size": 323504,
+      "sha256": "acd2f91ac22ca1351b991e976c9c3e37beced0e478fdfa076e7f466b7e3f88ce",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+          "size": 323504
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "size": 38320,
+      "sha256": "1f487bad9dd34956d9b726136bb02c01d0d747d73f711dd8f21b9160126831f0",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TextRenderingModule.dll",
+          "size": 38320
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.TilemapModule.dll",
+      "size": 69544,
+      "sha256": "70cd7bc3a18dc091d92893ab6e25cfdd1e9448de1a20b555a82c2271fa0d1e65",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.TilemapModule.dll",
+          "size": 69544
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UI.dll",
+      "size": 277504,
+      "sha256": "01f182fe018fbb123749f6e63cb401233b0e5a095384ee3743ab450a6bcb3d09",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UI.dll",
+          "size": 277504
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "size": 2259888,
+      "sha256": "e02112bfa1112a64fb1c4b902286d0f100deca6a320b29e629cfbc5a647970ec",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UIElementsModule.dll",
+          "size": 2259888
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UIModule.dll",
+      "size": 50096,
+      "sha256": "d63ca95c3123605f48a41543bffbfd32cc1dbf0bd3d5db7a9eafbe59ebab227d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UIModule.dll",
+          "size": 50096
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UmbraModule.dll",
+      "size": 24488,
+      "sha256": "1d2b5585036da5fd836736083b1def37799fde6ec309ed8abbd7e004626d347d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UmbraModule.dll",
+          "size": 24488
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+      "size": 35240,
+      "sha256": "28dee5dd9d1e6eec7b580b9efad2d5f841d61a7211289d6c01684e5facf29b47",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+          "size": 35240
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "size": 59312,
+      "sha256": "15a4838352b5f2e825e8a8b0a54df689afa267399bb304dc54f0dca1386d7f2b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+          "size": 59312
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "size": 28080,
+      "sha256": "50523de45d3a9765d13f68c7d61672d40561879f97c9fb8ecbb2c18562c1b8cd",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityConnectModule.dll",
+          "size": 28080
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityConsentModule.dll",
+      "size": 16296,
+      "sha256": "10b9f62031f9fe4582fd60a2b63974be4385558df87865ddc606733070454486",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityConsentModule.dll",
+          "size": 16296
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "size": 26544,
+      "sha256": "069ad4b31a2cb7e3550f31d4350dfbc931d2da1054339d95420437709c62766f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityCurlModule.dll",
+          "size": 26544
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "size": 29096,
+      "sha256": "552f51915ddde56f3e1b60ccaba6c453a2bfd41fb0175748384694d0eae2f9f3",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+          "size": 29096
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "size": 28592,
+      "sha256": "5b60cf27259c66b478bd757521b7ad380454719f14b46a5ab84420837b2c8081",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+          "size": 28592
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "size": 66984,
+      "sha256": "84eef05ae4d55b58f3fbe6c06558d79105db7b72c90284d409fc1f60727c7829",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+          "size": 66984
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "size": 28080,
+      "sha256": "5e2b4442f23dab31ee8662b50666f54f61ff782dbc10e6e7d2c6c4b027961f0f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+          "size": 28080
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "size": 35760,
+      "sha256": "0951044f0b5b2598744a8e1cf047a7883e8a9102528af718237ada7f57d2f40f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+          "size": 35760
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.VFXModule.dll",
+      "size": 80296,
+      "sha256": "d4742cca68df4515e59f67200b1963d862852abee92f540eb8a65c4d751ff4cd",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.VFXModule.dll",
+          "size": 80296
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.VRModule.dll",
+      "size": 32176,
+      "sha256": "dd8b9456315ff0e7ab4904f2ee435e5660a1366ca30927697a306adbe284c29a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.VRModule.dll",
+          "size": 32176
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+      "size": 227248,
+      "sha256": "eb519c09be71c4ab865fe876bc5eb559906b2dde47f3329542180f34544b4437",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+          "size": 227248
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "size": 31656,
+      "sha256": "64f579c695b5d2cd7e2b40f6e348f789b093816e1b3fa5fdaeba493b1a0a314c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.VehiclesModule.dll",
+          "size": 31656
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.VideoModule.dll",
+      "size": 48552,
+      "sha256": "fc37b75b07a9281ef849da7e4f2dde5b4ec96a10553b0eec03c252ce9280d6be",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.VideoModule.dll",
+          "size": 48552
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "size": 42408,
+      "sha256": "b650be59c8ad8058490a88ef789776ba4657dd2a8f0fdb6702507ee1cf6b8513",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+          "size": 42408
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.WindModule.dll",
+      "size": 27048,
+      "sha256": "6778e35990185b4bc2748864552ca06f97de91b2773efb43e58f726353604285",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.WindModule.dll",
+          "size": 27048
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.XRModule.dll",
+      "size": 86448,
+      "sha256": "1b9078a59b1048c7d8491046e62aa4684abd55d294778343bd399bd99c7f5bff",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.XRModule.dll",
+          "size": 86448
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/UnityEngine.dll",
+      "size": 201128,
+      "sha256": "ebff97ad6acf34aedd91cf6b2355827aa6a06df97bceab0e21c2cc19143dd663",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/UnityEngine.dll",
+          "size": 201128
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/mscorlib.dll",
+      "size": 4632064,
+      "sha256": "eaf6b07fd716403e8fedc054bdd1650142d1dc95d34c01d9485de97b5a0dd84b",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/mscorlib.dll",
+          "size": 4632064
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Managed/netstandard.dll",
+      "size": 90112,
+      "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Managed/netstandard.dll",
+          "size": 90112
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Plugins/x86_64/lib_burst_generated.dll",
+      "size": 438784,
+      "sha256": "c410480cc6a2a0bb87f701c84bc9e8933f942e0770674bcc082957f0c2f03986",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Plugins/x86_64/lib_burst_generated.dll",
+          "size": 438784
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Resources/unity default resources",
+      "size": 5922288,
+      "sha256": "96c07875f9764ceaa248eb5715503de54e55fe87166b909330a4ae209a644f70",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Resources/unity%20default%20resources",
+          "size": 5922288
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/Resources/unity_builtin_extra",
+      "size": 412520,
+      "sha256": "838d585e5b53964b76b9adde2e402ce6a623be6b702604c888023f082c9aa997",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/Resources/unity_builtin_extra",
+          "size": 412520
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/RuntimeInitializeOnLoads.json",
+      "size": 11574,
+      "sha256": "321bb5aff7d2b98e9cc4f1f337e2d1fe998da60889f71bdcd9f77de73210189a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/RuntimeInitializeOnLoads.json",
+          "size": 11574
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/ScriptingAssemblies.json",
+      "size": 4455,
+      "sha256": "8317209c28e32806fbda2e025b85dbdfa9300bc6f82a697c8da93714e8485576",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/ScriptingAssemblies.json",
+          "size": 4455
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/app.info",
+      "size": 31,
+      "sha256": "85058e3a328ba5bb23c6a73a39685b0f9e5ceb35426feb9701356e5b6d759106",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/app.info",
+          "size": 31
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/boot.config",
+      "size": 156,
+      "sha256": "3d70b1008efd3a6ec2d80c9d65dafd5f2c08b3656365a2ec418183544b4ad6db",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/boot.config",
+          "size": 156
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/globalgamemanagers",
+      "size": 346788,
+      "sha256": "806c4b16806dbc9c1d7ffd7d481db8f5b5eabe87d23454880345b64db7502e2a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/globalgamemanagers",
+          "size": 346788
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/globalgamemanagers.assets",
+      "size": 2121240,
+      "sha256": "5bc9e070f2536d3f517e1eb9c2cf7f4671501cbc373a7beb67eb9e721d6d6e9c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/globalgamemanagers.assets",
+          "size": 2121240
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/globalgamemanagers.assets.resS",
+      "size": 2919952,
+      "sha256": "9e6a822690a72c5222da118feb90eaf13af234869b3394e7c4a260d4fb8473fb",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/globalgamemanagers.assets.resS",
+          "size": 2919952
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/level0",
+      "size": 907432,
+      "sha256": "3133914a1492862ea6843c6b2f24853c8b65aa856876f57a3e364dea090ccbc1",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/level0",
+          "size": 907432
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/level1",
+      "size": 261808,
+      "sha256": "b4c765eda50a9763c4123d8629a5e5102d863d03fbb25f3261a531ea5d3305a4",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/level1",
+          "size": 261808
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/level1.resS",
+      "size": 577280,
+      "sha256": "92fa583caf3de1a8885b81d97d5370df181c7b02e4a9097b3c2187fc1a077b89",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/level1.resS",
+          "size": 577280
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/level2",
+      "size": 319528,
+      "sha256": "a5ce8aa3087b841ab19eb053caa0cb2590291997037e242f39656caa2570602c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/level2",
+          "size": 319528
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/level3",
+      "size": 2340,
+      "sha256": "3f02ff9dc2a068756a3665d9d45632c944bbc3b856219ee52d535c5064c6b201",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/level3",
+          "size": 2340
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/level4",
+      "size": 85272,
+      "sha256": "f42bf332a5573c18f521ba32030b1ba3059b3af54ff04b4d57330f7d522e306d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/level4",
+          "size": 85272
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/resources.assets",
+      "size": 5671112,
+      "sha256": "8ec4b7fe15b27ca4a0b7dc3c5fd53131d2537b77e439ae3936b01010a7b48669",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/resources.assets",
+          "size": 5671112
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/resources.assets.resS",
+      "size": 53157936,
+      "sha256": "72665a20dab77710a08a32dabefe68d6c507fc907c0a69c57f87d9e748c6d9e0",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/resources.assets.resS.part000",
+          "size": 41943040
+        },
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/resources.assets.resS.part001",
+          "size": 11214896
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/resources.resource",
+      "size": 275296,
+      "sha256": "bb3b45b8909c5bc0905e481760cbb633ff35046c34c9eacd96d09f7a7c7b684c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/resources.resource",
+          "size": 275296
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets0.assets",
+      "size": 17349964,
+      "sha256": "cf5dbddba18772bd3894cc817bc8ef32b04ce115fb3bc0855f266aaccc58ff3e",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets0.assets",
+          "size": 17349964
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets0.assets.resS",
+      "size": 138283696,
+      "sha256": "fc570e013a0b24ed0a39b59074fdc53f14f3e2fa08d5a99208b177415daa284f",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets0.assets.resS.part000",
+          "size": 41943040
+        },
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets0.assets.resS.part001",
+          "size": 41943040
+        },
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets0.assets.resS.part002",
+          "size": 41943040
+        },
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets0.assets.resS.part003",
+          "size": 12454576
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets0.resource",
+      "size": 3154240,
+      "sha256": "7e56f7723e893f624a24f95e8d9662bc81f6f3c2aeb217a5ee509bc45a204b5c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets0.resource",
+          "size": 3154240
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets1.assets",
+      "size": 3811336,
+      "sha256": "ec093a09c32ef9a0419e28f9d14b19e76e6b869edaf28f9a3009cc1db0255a62",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets1.assets",
+          "size": 3811336
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets1.assets.resS",
+      "size": 102364160,
+      "sha256": "68a1285468806a9755edb38fd61fe37082fe713683be537bcc2f2215b5454012",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets1.assets.resS.part000",
+          "size": 41943040
+        },
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets1.assets.resS.part001",
+          "size": 41943040
+        },
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets1.assets.resS.part002",
+          "size": 18478080
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets2.assets",
+      "size": 235088,
+      "sha256": "132451d59098f8bbf80ebac457bf66fd41f0eb34e93a232fa0485195572781e5",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets2.assets",
+          "size": 235088
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets2.assets.resS",
+      "size": 5289408,
+      "sha256": "9472d4b53eb90e69f9788a1420a74a73567be03b6af4badc665211791ab5f818",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets2.assets.resS",
+          "size": 5289408
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets3.assets",
+      "size": 373,
+      "sha256": "fb087fa1928e865890dbe354031496926a927e16cad0f9e07acb269cf733d1ad",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets3.assets",
+          "size": 373
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets4.assets",
+      "size": 60964,
+      "sha256": "c93296e0c1f7f51a781ba2342e319b5f14f39a0db4bddc48ec7ef86ae4341e63",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets4.assets",
+          "size": 60964
+        }
+      ]
+    },
+    {
+      "path": "Adventure Of Liberty_Data/sharedassets4.assets.resS",
+      "size": 18185184,
+      "sha256": "a39e7709e4df9bff28d562bd5b877aa9a7c3dd538ee514adb0434e00b200bb42",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/Adventure%20Of%20Liberty_Data/sharedassets4.assets.resS",
+          "size": 18185184
+        }
+      ]
+    },
+    {
+      "path": "D3D12/D3D12Core.dll",
+      "size": 4725304,
+      "sha256": "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/D3D12/D3D12Core.dll",
+          "size": 4725304
+        }
+      ]
+    },
+    {
+      "path": "FishNet.SDK.Id",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/FishNet.SDK.Id",
+          "size": 0
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+      "size": 611248,
+      "sha256": "d925a042ec1c477ed0764563211ddf61034a4363b0efd4eb2c8e652ada566c6d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+          "size": 611248
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "size": 7828912,
+      "sha256": "74057a5f895dedf9e6eea9d339cc2bd954dc7eec7620cc895ecad2920900e30a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+          "size": 7828912
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+          "size": 1605
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+          "size": 60575
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "size": 29066,
+      "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/2.0/machine.config",
+          "size": 29066
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "size": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/2.0/settings.map",
+          "size": 2622
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
+      "size": 11635,
+      "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/2.0/web.config",
+          "size": 11635
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+          "size": 1605
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+          "size": 60575
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "size": 33598,
+      "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.0/machine.config",
+          "size": 33598
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.0/settings.map",
+          "size": 2622
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
+      "size": 18802,
+      "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.0/web.config",
+          "size": 18802
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+          "size": 1605
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+          "size": 60575
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "size": 34056,
+      "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.5/machine.config",
+          "size": 34056
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.5/settings.map",
+          "size": 2622
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
+      "size": 18811,
+      "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/4.5/web.config",
+          "size": 18811
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/browscap.ini",
+      "size": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/browscap.ini",
+          "size": 311984
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/config",
+      "size": 3815,
+      "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/config",
+          "size": 3815
+        }
+      ]
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "size": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/MonoBleedingEdge/etc/mono/mconfig/config.xml",
+          "size": 25817
+        }
+      ]
+    },
+    {
+      "path": "UnityCrashHandler64.exe",
+      "size": 1602472,
+      "sha256": "0c39946443280e5f86d5efdb279c760a3d27e63cd7ddd1294e7c8bb11d1665ec",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/UnityCrashHandler64.exe",
+          "size": 1602472
+        }
+      ]
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "size": 36640688,
+      "sha256": "1bfbc616d81b0ce3b461f83bb7bfb4b9f79b3b3b69d1fd1310cb62a383879809",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/UnityPlayer.dll",
+          "size": 36640688
+        }
+      ]
+    },
+    {
+      "path": "dstorage.dll",
+      "size": 206904,
+      "sha256": "cae65787f61514bec6f012f44546e68b19e39d8854a9ab52af813370d44b272a",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/dstorage.dll",
+          "size": 206904
+        }
+      ]
+    },
+    {
+      "path": "dstoragecore.dll",
+      "size": 1482784,
+      "sha256": "cf85b19a92a8276f8baca0db9bbcd60735bad50768deb303d310e84d5f4fdd11",
+      "parts": [
+        {
+          "url": "https://cbmqewjirdthmrjkjqix.supabase.co/storage/v1/object/public/launcher-files/releases/2026.12.29/dstoragecore.dll",
+          "size": 1482784
+        }
+      ]
+    }
+  ]
+}
